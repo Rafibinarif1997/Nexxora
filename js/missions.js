@@ -7,7 +7,7 @@ const $=s=>document.querySelector(s);let account=null,missions=[],ownedTokenIds=
 function toast(s){const t=$("#toast");t.textContent=s;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),3500);}
 async function call(body){const r=await fetch(API,{method:body?"POST":"GET",headers:{apikey:KEY,"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined});const d=await r.json();if(!r.ok)throw Error(d.error||"Mission service unavailable");return d;}
 async function auth(intent,payload){const c=await call({action:"challenge",intent,wallet:account,payload});const signature=await window.ethereum.request({method:"personal_sign",params:[c.message,account]});return{message:c.message,signature,payload};}
-async function executeEvolution(tokenId,newLevel){
+async function executeEvolution(tokenId,currentLevel,targetLevel){
  if(!window.ethereum)throw Error("Connect the contract-owner wallet to execute evolution.");
  const chainId=await window.ethereum.request({method:"eth_chainId"});
  if(Number(BigInt(chainId))!==4663)throw Error("Switch your wallet to Robinhood Chain (Chain ID 4663) first.");
@@ -16,19 +16,23 @@ async function executeEvolution(tokenId,newLevel){
  const abi=parseAbi(["function setTokenLevel(uint256 tokenId,uint8 newLevel)"]);
  const walletClient=createWalletClient({account:getAddress(account),chain,transport:custom(window.ethereum)});
  const publicClient=createPublicClient({chain,transport:http("https://rpc.mainnet.chain.robinhood.com")});
- toast("Confirm the evolution transaction in your wallet…");
- const hash=await walletClient.writeContract({address:CONFIG.nft.contractAddress,abi,functionName:"setTokenLevel",args:[BigInt(tokenId),newLevel]});
- toast("Transaction sent. Waiting for Robinhood Chain confirmation…");
- const receipt=await publicClient.waitForTransactionReceipt({hash});
- if(receipt.status!=="success")throw Error("Evolution transaction reverted on-chain.");
- const payload={tokenId,newLevel,transactionHash:hash};
- const signed=await auth("review",payload);
- await call({action:"record_evolution",...signed});
- return hash;
+ let lastHash="";
+ for(let level=currentLevel+1;level<=targetLevel;level++){
+  toast("Confirm Evolution Level "+level+" in your wallet…");
+  const hash=await walletClient.writeContract({address:CONFIG.nft.contractAddress,abi,functionName:"setTokenLevel",args:[BigInt(tokenId),level]});
+  toast("Level "+level+" transaction sent. Waiting for confirmation…");
+  const receipt=await publicClient.waitForTransactionReceipt({hash});
+  if(receipt.status!=="success")throw Error("Evolution Level "+level+" transaction reverted on-chain.");
+  const payload={tokenId,newLevel:level,transactionHash:hash};
+  const signed=await auth("review",payload);
+  await call({action:"record_evolution",...signed});
+  lastHash=hash;
+ }
+ return lastHash;
 }
 async function completeEvolution(result,tokenId){
  if(result.targetLevel&&result.currentLevel&&result.targetLevel>result.currentLevel){
-  const hash=await executeEvolution(tokenId,result.targetLevel);
+  const hash=await executeEvolution(tokenId,result.currentLevel,result.targetLevel);
   toast("NFT evolved to Level "+result.targetLevel+" · "+hash.slice(0,10)+"…");
   return true;
  }
