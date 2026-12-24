@@ -1,7 +1,7 @@
 import {connectWallet,shortenAddress,watchWallet} from "./wallet.js";
 const API="https://sncucqxtjkyzwndjkujj.supabase.co/functions/v1/nexxora-missions";
 const KEY="sb_publishable_T7dMpeBYqV5ajAGDBcIh3g_StKEc_A-";
-const OWNER="0xe5cae2eaedd01f392c141d381a36ed1dbcf e1d8b".replaceAll(" ","");
+const OWNER="0xe5cae2eaedd01f392c141d381a36ed1dbcfe1d8b";
 const $=s=>document.querySelector(s);let account=null,missions=[];let toastTimer;
 function toast(s){const t=$("#toast");t.textContent=s;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),3500);}
 async function call(body){const r=await fetch(API,{method:body?"POST":"GET",headers:{apikey:KEY,"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined});const d=await r.json();if(!r.ok)throw Error(d.error||"Mission service unavailable");return d;}
