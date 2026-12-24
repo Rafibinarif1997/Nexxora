@@ -16,7 +16,8 @@ describe("NexxoraGenesis", function () {
   it("sets collection identity, metadata URI and faction ranges", async function () {
     expect(await contract.name()).to.equal("NEXXORA Genesis");
     expect(await contract.symbol()).to.equal("NEXXORA");
-    await contract.connect(alice).publicMint(1).catch(() => {});
+    await contract.setPublicMintSettings(0, true);
+    await contract.connect(alice).publicMint(1);
     expect(await contract.tokenURI(1)).to.equal(BASE + "001.json");
     expect(await contract.factionOf(1)).to.equal("SOLARIS");
     expect(await contract.factionOf(112)).to.equal("UMBRA");
@@ -91,7 +92,8 @@ describe("NexxoraGenesis", function () {
 
   it("allows base URI updates until frozen", async function () {
     await contract.setBaseURI("ipfs://example/");
-    await contract.connect(alice).publicMint(1).catch(() => {});
+    await contract.setPublicMintSettings(0, true);
+    await contract.connect(alice).publicMint(1);
     await contract.freezeBaseURI();
     await expect(contract.setBaseURI("ipfs://changed/")).to.be.revertedWith("Base URI is frozen");
   });
