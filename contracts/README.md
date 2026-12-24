@@ -1,43 +1,67 @@
 # NEXXORA Genesis — Robinhood Chain
 
-## Contract configuration
+## Collection
 
-- Standard: ERC-721 (OpenZeppelin Contracts 5.x)
-- Collection: NEXXORA Genesis (NEXXORA)
-- Maximum supply: 333
-- Factions: token IDs 1–111 SOLARIS, 112–222 UMBRA, 223–333 VORTEX
-- Initial mint model: owner-only batches of up to 20; no mint fee
-- Transfers: standard ERC-721 transfers; no transfer tax or lock
-- Metadata: `https://rafibinarif1997.github.io/Nexxora/metadata/` with zero-padded JSON filenames (for example, token 1 is `001.json`)
+- ERC-721: **NEXXORA Genesis** (NEXXORA)
+- Maximum supply: **333**
+- Factions: 1–111 SOLARIS, 112–222 UMBRA, 223–333 VORTEX
+- Metadata base: `https://rafibinarif1997.github.io/Nexxora/metadata/`
+- Token metadata filenames: `001.json` through `333.json`
 
-The contract does not invent or embed a contract address. The address exists only after a signed deployment transaction is mined.
+## Mint phases
 
-## Robinhood Chain network
+### Free GTD
+- Owner publishes a Merkle root and opens the GTD phase with `setGTDSettings(root, true)`.
+- Each allowlisted wallet claims free NFTs with `gtdMint(quantity, walletAllowance, proof)`.
+- Merkle leaf: `keccak256(abi.encode(walletAddress, walletAllowance))`.
+- The on-chain allowance prevents a wallet from claiming more than its approved allocation.
+- Close the phase with `setGTDSettings(root, false)`.
 
-| Setting | Mainnet | Testnet |
-| --- | --- | --- |
-| Chain ID | 4663 | 46630 |
-| RPC | https://rpc.mainnet.chain.robinhood.com | https://rpc.testnet.chain.robinhood.com |
-| Gas token | ETH | ETH |
-| Explorer | https://robinhoodchain.blockscout.com | https://explorer.testnet.chain.robinhood.com |
+### Paid public mint
+- Owner sets price in wei, wallet limit, and phase state using `setPublicMintSettings(priceWei, walletLimit, true)`.
+- Public mint is disabled by default and cannot be opened with a zero price.
+- Wallet limit `0` means unlimited.
+- Users call `publicMint(quantity)` and pay exactly `priceWei * quantity` in native ETH.
+- Owner withdraws collected proceeds with `withdraw(recipient)`.
 
-Public RPC endpoints are rate-limited. Use a reputable RPC provider for production deployment.
+### Owner reserve mint
+- `mintBatch(to, quantity)` is owner-only and limited to 20 per transaction.
+- GTD, public and reserve mints share the same hard cap of 333.
 
-## Dependencies
+## Robinhood Chain mainnet
 
-Use Solidity 0.8.24 or compatible and OpenZeppelin Contracts 5.x.
+- Chain ID: `4663`
+- RPC: `https://rpc.mainnet.chain.robinhood.com`
+- Gas token: ETH
+- Explorer: `https://robinhoodchain.blockscout.com`
 
-## Deployment checklist
+Public RPC endpoints may be rate-limited. A dedicated RPC provider is recommended for production.
 
-1. Review the contract and metadata files.
-2. Deploy to Robinhood Chain Testnet first.
-3. Verify the contract source on the matching Blockscout explorer.
-4. Test minting, tokenURI, factionOf, transfers, and balanceOf-based holder checks.
-5. Only after approval, deploy the same reviewed source to mainnet and verify it.
-6. Save the deployed address in the website configuration and verify ownership from the deployed contract.
+## Build and deploy
 
-Never put a wallet private key, seed phrase, or deployer secret in this repository or website code. The deployer must sign the deployment transaction in their own wallet and pay network gas in ETH.
+Requirements: Node.js 18+.
 
-## Important mint note
+```bash
+cd contracts
+npm install
+cp .env.example .env
+```
 
-This initial contract is owner-mint only because no public mint price, allowlist, or public mint rules have been specified. It does not charge users. Do not advertise public minting until a separately reviewed public-mint flow is agreed and implemented.
+Set `DEPLOYER_PRIVATE_KEY` in the local `.env` file only. Never commit it, paste it into chat, or put it in frontend code. The deployer must sign the deployment transaction with their own wallet and pay gas.
+
+```bash
+npm run compile
+npm run deploy:robinhood
+```
+
+The deployment script prints the contract address after the transaction is mined. Verify the source on Robinhood Blockscout before configuring the website.
+
+## Before opening mint
+
+1. Generate and independently verify the GTD Merkle root and proofs.
+2. Decide the GTD allocations and public mint price.
+3. Test GTD claim limits, public payments, wallet limits, total supply, metadata, transfers and withdrawals on testnet.
+4. Review the final contract and deployment transaction.
+5. Deploy to mainnet only after testing.
+
+The contract has no royalty, transfer tax, or transfer lock. The base URI can be permanently frozen by the owner; do this only after metadata is final.
