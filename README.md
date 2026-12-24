@@ -2,16 +2,17 @@
 
 333 Genesis Collectibles · Robinhood Chain
 
-Initial public website scaffold for the NEXORA premium collectible ecosystem.
+## Deploy with GitHub Pages (Deploy from a branch)
 
-## Deploy to GitHub Pages
-1. Repository Settings → Pages.
-2. Set Source to GitHub Actions.
-3. Push to main; the included workflow deploys the static site.
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**.
+4. Click **Save**. GitHub Pages will publish the root `index.html` and its folders directly from the main branch.
 
-## Status
-- Responsive public landing page and navigation: implemented.
-- Collection, factions, lore, roadmap, FAQ and hub routes: starter pages.
+## Project status
+
+- Responsive public landing page and navigation: starter implementation.
+- Collection, factions, lore, roadmap, FAQ and Holder Hub routes: starter pages.
 - Wallet connection, minting, Supabase authentication, gameplay and admin: not yet enabled.
 - No contract address, RPC endpoint, token, artwork or rewards are assumed.
 
