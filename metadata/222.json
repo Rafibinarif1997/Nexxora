@@ -1,0 +1,35 @@
+{
+  "name": "Oracle Phantom Protocol",
+  "description": "Oracle Phantom Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/222.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Hood"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Spectral Sight"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Carbon Weave"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Shadow Veil"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Dusk"
+    }
+  ]
+}

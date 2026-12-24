@@ -1,0 +1,35 @@
+{
+  "name": "Rift Glitch Mirage",
+  "description": "Rift Glitch Mirage is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/255.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Neural Helm"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Pulse Optics"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Nano Mesh"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Neon Drift"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Nexus"
+    }
+  ]
+}

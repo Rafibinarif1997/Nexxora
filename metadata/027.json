@@ -1,0 +1,35 @@
+{
+  "name": "Vanguard Radiant Sovereign",
+  "description": "Vanguard Radiant Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/027.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "SOLARIS"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Sentinel Mask"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Pulse Optics"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Nano Mesh"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Neon Drift"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Sol"
+    }
+  ]
+}

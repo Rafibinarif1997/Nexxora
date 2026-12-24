@@ -1,0 +1,35 @@
+{
+  "name": "Rift Morrow Ascendant",
+  "description": "Rift Morrow Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/213.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Pulse Optics"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Nano Mesh"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Neon Drift"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Phantom"
+    }
+  ]
+}

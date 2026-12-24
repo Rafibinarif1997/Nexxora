@@ -1,0 +1,35 @@
+{
+  "name": "Drifter Orbit Origin",
+  "description": "Drifter Orbit Origin is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/257.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Exo Shell"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Amber Lens"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Titanium"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ion Surge"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Glitch"
+    }
+  ]
+}
