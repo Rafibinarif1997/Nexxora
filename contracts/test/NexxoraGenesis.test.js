@@ -24,6 +24,42 @@ describe("NexxoraGenesis", function () {
     expect(await contract.factionOf(223)).to.equal("VORTEX");
   });
 
+
+  it("starts at Genesis metadata and switches URI as the NFT evolves", async function () {
+    await contract.setPublicMintSettings(0, true);
+    await contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") });
+    expect(await contract.tokenLevel(1)).to.equal(0);
+    expect(await contract.tokenURI(1)).to.equal(BASE + "001.json");
+
+    await contract.setTokenLevel(1, 2);
+    expect(await contract.tokenLevel(1)).to.equal(2);
+    expect(await contract.tokenURI(1)).to.equal(BASE + "evolution/level-2/001.json");
+
+    await contract.setTokenLevel(1, 3);
+    expect(await contract.tokenURI(1)).to.equal(BASE + "evolution/level-3/001.json");
+    await expect(contract.setTokenLevel(1, 5)).to.be.revertedWith("Evolution must be sequential");
+  });
+
+  it("restricts evolution updates to the owner and rejects invalid levels", async function () {
+    await contract.setPublicMintSettings(0, true);
+    await contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") });
+    await expect(contract.connect(alice).setTokenLevel(1, 2))
+      .to.be.revertedWithCustomError(contract, "OwnableUnauthorizedAccount");
+    await expect(contract.setTokenLevel(1, 1)).to.be.revertedWith("Invalid evolution level");
+    await expect(contract.setTokenLevel(1, 6)).to.be.revertedWith("Invalid evolution level");
+    await expect(contract.setTokenLevel(2, 2)).to.be.revertedWith("ERC721: invalid token ID");
+  });
+
+  it("keeps evolution level when the NFT is transferred", async function () {
+    await contract.setPublicMintSettings(0, true);
+    await contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") });
+    await contract.setTokenLevel(1, 2);
+    await contract.connect(alice).transferFrom(alice.address, bob.address, 1);
+    expect(await contract.ownerOf(1)).to.equal(bob.address);
+    expect(await contract.tokenLevel(1)).to.equal(2);
+    expect(await contract.tokenURI(1)).to.equal(BASE + "evolution/level-2/001.json");
+  });
+
   it("charges 0.0005 ETH per GTD NFT and mints directly to the allowlisted wallet", async function () {
     const allowance = 2;
     const leaf = ethers.keccak256(
