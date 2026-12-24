@@ -109,7 +109,7 @@ Deno.serve(async (req:Request)=>{
       if(wallet!==owner) return reply({error:"Only the NEXXORA contract owner can review missions"},403);
       const p=body.payload||{};
       if(p.listPending===true) {
-        const pending=await db("nexxora_mission_submissions?status=eq.pending&select=id,wallet_address,token_id,mission_id,evidence_url,evidence,created_at&order=created_at.asc");
+        const pending=await db("nexxora_mission_submissions?status=eq.pending&select=id,wallet_address,token_id,mission_id,evidence_url,evidence,created_at,mission:nexxora_missions(title,slug)&order=created_at.asc");
         return reply({pending});
       }
       const id=String(p.submissionId||""); const status=p.status;
@@ -117,7 +117,8 @@ Deno.serve(async (req:Request)=>{
       const rows=await db("nexxora_mission_submissions?id=eq."+encodeURIComponent(id)+"&status=eq.pending&select=id,wallet_address,token_id,mission_id");
       const sub=rows?.[0]; if(!sub) return reply({error:"Pending submission not found"},404);
       if(status==="verified" && await currentOwner(Number(sub.token_id))!==getAddress(sub.wallet_address)) return reply({error:"Wallet no longer owns this NFT"},409);
-      await db("nexxora_mission_submissions?id=eq."+encodeURIComponent(id)+"&status=eq.pending",{method:"PATCH",headers:{Prefer:"return=minimal"},body:JSON.stringify({status,reviewer_note:String(p.note||"").slice(0,500),reviewed_at:new Date().toISOString()})});
+      const reviewed=await db("nexxora_mission_submissions?id=eq."+encodeURIComponent(id)+"&status=eq.pending",{method:"PATCH",headers:{Prefer:"return=representation"},body:JSON.stringify({status,reviewer_note:String(p.note||"").slice(0,500),reviewed_at:new Date().toISOString()})});
+      if(!reviewed?.length) return reply({error:"Submission was already reviewed"},409);
       if(status==="rejected") return reply({status:"rejected"});
       const verified=await db("nexxora_mission_submissions?wallet_address=eq."+encodeURIComponent(sub.wallet_address)+"&token_id=eq."+sub.token_id+"&status=eq.verified&select=mission_id");
       const uniqueCount=new Set((verified||[]).map((x:any)=>x.mission_id)).size;
