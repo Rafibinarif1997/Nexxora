@@ -7,6 +7,7 @@
 - Factions: token IDs 1–111 SOLARIS, 112–222 UMBRA, 223–333 VORTEX
 - Metadata base URI: `https://rafibinarif1997.github.io/Nexxora/metadata/`
 - Metadata files: `001.json` through `333.json`
+- Evolution: five levels; evolved metadata and artwork are generated under `metadata/evolution/` and `assets/evolution/`
 
 ## Mint design
 
@@ -36,6 +37,18 @@ GTD mint costs **0.0005 ETH per NFT**. Public mint costs **0.001 ETH per NFT**. 
 - GTD and public mint cannot consume the remaining reserved allocation.
 
 All three phases share the hard cap of 333. The team reserve quantity is configurable before minting begins; GTD and public share the remaining supply.
+
+## NFT evolution
+
+- Level 1 — Genesis: the original mint state.
+- Level 2 — Awakened: after 5 verified missions.
+- Level 3 — Ascended: after 15 verified missions.
+- Level 4 — Elite: after 30 verified missions.
+- Level 5 — Legendary: after 50 verified missions.
+- The contract stores each token's level and switches `tokenURI` to the matching level-specific metadata path. Levels are sequential and cannot be reduced.
+- The owner-only `setTokenLevel(tokenId, newLevel)` function is intended to be called only by a trusted mission-verification backend after checking that the connected wallet owns the NFT and the required missions are complete. Never expose an owner key in the website.
+- The generator script creates 1,332 evolved SVG artworks and 1,332 metadata JSON files. The GitHub Actions workflow commits those static assets so GitHub Pages can serve them.
+- Mission verification is not live until a dedicated NEXXORA Supabase project, secure verification logic, and owner transaction signer are configured. The existing Supabase projects do not include a NEXXORA project.
 
 ## Owner controls
 - Configure GTD Merkle root, wallet limit, and phase state.
