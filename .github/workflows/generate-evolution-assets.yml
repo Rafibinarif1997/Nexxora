@@ -1,0 +1,37 @@
+name: Generate NEXXORA Evolution Assets
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "contracts/contracts/NexxoraGenesis.sol"
+      - "scripts/generate-evolution-assets.mjs"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate level metadata and artwork
+        run: node scripts/generate-evolution-assets.mjs
+      - name: Commit generated evolution assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metadata/evolution assets/evolution
+          if git diff --cached --quiet; then
+            echo "Evolution assets are already up to date."
+          else
+            git commit -m "Generate NEXXORA evolution artwork and metadata"
+            git push
+          fi
