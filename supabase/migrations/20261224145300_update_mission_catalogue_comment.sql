@@ -1,0 +1,1 @@
+comment on table public.nexxora_missions is 'NEXXORA Genesis mission catalogue. Active missions accept wallet-signed submissions and require owner review.';
