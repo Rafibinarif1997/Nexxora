@@ -94,6 +94,12 @@ button.addEventListener("click",async()=>{
   catch(error){notify(error?.message||"Wallet connection cancelled.");render();}
   finally{button.disabled=false;}
 });
+window.addEventListener("nexora:wallet",event=>{setAccount(event.detail?.account||null);});
 watchWallet(next=>{setAccount(next);notify(next?"Wallet account changed. Scanning NFTs…":"Wallet disconnected.");});
+if(window.ethereum?.request){
+  window.ethereum.request({method:"eth_accounts"}).then(accounts=>{
+    if(accounts?.[0]&&!account)setAccount(accounts[0]);
+  }).catch(()=>{});
+}
 document.querySelector("#year").textContent=String(new Date().getFullYear());
 render();
