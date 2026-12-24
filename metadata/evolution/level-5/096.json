@@ -1,0 +1,43 @@
+{
+  "name": "Oracle Dawn Overdrive · Legendary",
+  "description": "Oracle Dawn Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 5 — Legendary.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-5/096.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "SOLARIS"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Pilot Mask"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Spectral Sight"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Carbon Weave"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Shadow Veil"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Pyra"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 5
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Legendary"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Sentinel Dusk Mirage · Legendary",
+  "description": "Sentinel Dusk Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 5 — Legendary.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-5/143.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Neural Helm"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Amber Lens"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Titanium"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ion Surge"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Raven"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 5
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Legendary"
+    }
+  ]
+}

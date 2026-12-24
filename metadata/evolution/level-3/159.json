@@ -1,0 +1,43 @@
+{
+  "name": "Oracle Wraith Mirage · Ascended",
+  "description": "Oracle Wraith Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 3 — Ascended.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-3/159.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Neural Helm"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Pulse Optics"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Nano Mesh"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Neon Drift"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Obsidian"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 3
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Ascended"
+    }
+  ]
+}

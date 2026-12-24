@@ -1,0 +1,43 @@
+{
+  "name": "Oracle Crown Sovereign · Legendary",
+  "description": "Oracle Crown Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 5 — Legendary.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-5/075.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "SOLARIS"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Sentinel Mask"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Pulse Optics"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Nano Mesh"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Neon Drift"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Ember"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 5
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Legendary"
+    }
+  ]
+}

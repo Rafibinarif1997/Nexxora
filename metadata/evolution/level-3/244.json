@@ -1,0 +1,43 @@
+{
+  "name": "Aegis Glitch Zero · Ascended",
+  "description": "Aegis Glitch Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 3 — Ascended.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-3/244.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Void Gaze"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Ceramic Alloy"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ancient Signal"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Nexus"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 3
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Ascended"
+    }
+  ]
+}

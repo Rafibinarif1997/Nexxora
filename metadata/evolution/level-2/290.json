@@ -1,0 +1,43 @@
+{
+  "name": "Sentinel Orbit Apex · Awakened",
+  "description": "Sentinel Orbit Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 2 — Awakened.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-2/290.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Halo"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Prism Eyes"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Quantum Plate"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Stellar Dust"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Glitch"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 2
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Awakened"
+    }
+  ]
+}

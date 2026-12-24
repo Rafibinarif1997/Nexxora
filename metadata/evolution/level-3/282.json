@@ -1,0 +1,43 @@
+{
+  "name": "Outrider Pulse Exile · Ascended",
+  "description": "Outrider Pulse Exile is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 3 — Ascended.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-3/282.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Halo"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Spectral Sight"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Carbon Weave"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Shadow Veil"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Axiom"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 3
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Ascended"
+    }
+  ]
+}

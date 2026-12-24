@@ -1,0 +1,43 @@
+{
+  "name": "Echo Ion Zero · Awakened",
+  "description": "Echo Ion Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 2 — Awakened.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-2/292.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Void Gaze"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Ceramic Alloy"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ancient Signal"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Orbit"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 2
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Awakened"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Aegis Nova Reforged · Elite",
+  "description": "Aegis Nova Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 4 — Elite.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-4/265.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Exo Shell"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Mono Scanner"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Reactive Fiber"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Solar Flare"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Cipher"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 4
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Elite"
+    }
+  ]
+}

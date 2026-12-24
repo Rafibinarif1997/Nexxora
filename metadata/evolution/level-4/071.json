@@ -1,0 +1,43 @@
+{
+  "name": "Monarch Radiant Eternal · Elite",
+  "description": "Monarch Radiant Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 4 — Elite.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-4/071.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "SOLARIS"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Neural Helm"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Amber Lens"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Titanium"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ion Surge"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Sol"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 4
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Elite"
+    }
+  ]
+}

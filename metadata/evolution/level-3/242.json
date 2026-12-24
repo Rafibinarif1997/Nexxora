@@ -1,0 +1,43 @@
+{
+  "name": "Specter Nexus Apex · Ascended",
+  "description": "Specter Nexus Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 3 — Ascended.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-3/242.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Halo"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Prism Eyes"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Quantum Plate"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Stellar Dust"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Vector"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 3
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Ascended"
+    }
+  ]
+}

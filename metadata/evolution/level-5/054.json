@@ -1,0 +1,43 @@
+{
+  "name": "Oracle Helios Unbound · Legendary",
+  "description": "Oracle Helios Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 5 — Legendary.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-5/054.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "SOLARIS"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Hood"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Spectral Sight"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Carbon Weave"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Shadow Veil"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Dawn"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 5
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Legendary"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Cipher Radiant Unknown · Elite",
+  "description": "Cipher Radiant Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 4 — Elite.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-4/060.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "SOLARIS"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Spectral Sight"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Carbon Weave"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Shadow Veil"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Sol"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 4
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Elite"
+    }
+  ]
+}

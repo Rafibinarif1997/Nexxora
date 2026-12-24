@@ -1,0 +1,43 @@
+{
+  "name": "Echo Vector Ascendant · Awakened",
+  "description": "Echo Vector Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 2 — Awakened.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-2/229.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Mono Scanner"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Reactive Fiber"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Solar Flare"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Pulse"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 2
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Awakened"
+    }
+  ]
+}

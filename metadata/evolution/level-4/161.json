@@ -1,0 +1,43 @@
+{
+  "name": "Paragon Eclipse Origin · Elite",
+  "description": "Paragon Eclipse Origin is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 4 — Elite.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-4/161.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Exo Shell"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Amber Lens"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Titanium"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ion Surge"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Wraith"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 4
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Elite"
+    }
+  ]
+}

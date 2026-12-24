@@ -1,0 +1,43 @@
+{
+  "name": "Cipher Pyra Eternal · Awakened",
+  "description": "Cipher Pyra Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 2 — Awakened.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-2/039.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "SOLARIS"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Neural Helm"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Pulse Optics"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Nano Mesh"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Neon Drift"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Zenith"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 2
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Awakened"
+    }
+  ]
+}

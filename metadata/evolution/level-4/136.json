@@ -1,0 +1,43 @@
+{
+  "name": "Revenant Morrow Awakened · Elite",
+  "description": "Revenant Morrow Awakened is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 4 — Elite.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-4/136.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Pilot Mask"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Void Gaze"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Ceramic Alloy"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ancient Signal"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Phantom"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 4
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Elite"
+    }
+  ]
+}

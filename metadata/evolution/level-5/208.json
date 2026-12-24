@@ -1,0 +1,43 @@
+{
+  "name": "Echo Nyx Overdrive · Legendary",
+  "description": "Echo Nyx Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 5 — Legendary.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-5/208.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Pilot Mask"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Void Gaze"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Ceramic Alloy"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ancient Signal"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Noctis"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 5
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Legendary"
+    }
+  ]
+}

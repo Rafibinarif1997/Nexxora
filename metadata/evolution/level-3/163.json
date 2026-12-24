@@ -1,0 +1,43 @@
+{
+  "name": "Nomad Raven Prime · Ascended",
+  "description": "Nomad Raven Prime is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe. This Genesis NFT has evolved to Level 3 — Ascended.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/evolution/level-3/163.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Sentinel Mask"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Mono Scanner"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Reactive Fiber"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Solar Flare"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Eclipse"
+    },
+    {
+      "trait_type": "Evolution Level",
+      "value": 3
+    },
+    {
+      "trait_type": "Evolution",
+      "value": "Ascended"
+    }
+  ]
+}
