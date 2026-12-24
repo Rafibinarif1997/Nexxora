@@ -30,6 +30,7 @@ contract NexxoraGenesis is ERC721, Ownable {
 
     mapping(address => uint256) public gtdMinted;
     mapping(address => uint256) public publicMinted;
+    mapping(uint256 => uint8) public tokenLevel;
 
     event GTDSettingsUpdated(bytes32 indexed merkleRoot, uint256 walletLimit, bool mintOpen);
     event PublicMintSettingsUpdated(uint256 walletLimit, bool mintOpen);
@@ -37,6 +38,7 @@ contract NexxoraGenesis is ERC721, Ownable {
     event BaseURIUpdated(string newBaseURI);
     event BaseURIFrozen();
     event Minted(address indexed recipient, uint256 quantity, uint8 indexed mintType);
+    event TokenLevelUpdated(uint256 indexed tokenId, uint8 previousLevel, uint8 newLevel);
 
     constructor(string memory initialBaseURI)
         ERC721("NEXXORA Genesis", "NEXXORA")
@@ -141,13 +143,36 @@ contract NexxoraGenesis is ERC721, Ownable {
         }
     }
 
-    /// @notice OpenSea-compatible 001.json ... 333.json metadata paths.
+    /// @notice Owner records a verified mission progression level. Levels can only increase, from 1 to 5.
+    /// @dev The trusted mission backend must verify task completion and wallet ownership before calling this function.
+    function setTokenLevel(uint256 tokenId, uint8 newLevel) external onlyOwner {
+        _requireOwned(tokenId);
+        require(newLevel >= 2 && newLevel <= 5, "Invalid evolution level");
+        uint8 previousLevel = tokenLevel[tokenId];
+        uint8 currentLevel = previousLevel == 0 ? 1 : previousLevel;
+        require(newLevel == currentLevel + 1, "Evolution must be sequential");
+        tokenLevel[tokenId] = newLevel;
+        emit TokenLevelUpdated(tokenId, currentLevel, newLevel);
+    }
+
+    /// @notice OpenSea-compatible metadata path that changes when a token evolves.
     function tokenURI(uint256 tokenId) public view override returns (string memory) {
         _requireOwned(tokenId);
+        uint8 level = tokenLevel[tokenId];
+        if (level == 0) {
+            string memory id = Strings.toString(tokenId);
+            if (tokenId < 10) return string.concat(_baseURI(), "00", id, ".json");
+            if (tokenId < 100) return string.concat(_baseURI(), "0", id, ".json");
+            return string.concat(_baseURI(), id, ".json");
+        }
+        return string.concat(_baseURI(), "evolution/level-", Strings.toString(level), "/", _paddedTokenId(tokenId), ".json");
+    }
+
+    function _paddedTokenId(uint256 tokenId) internal pure returns (string memory) {
         string memory id = Strings.toString(tokenId);
-        if (tokenId < 10) return string.concat(_baseURI(), "00", id, ".json");
-        if (tokenId < 100) return string.concat(_baseURI(), "0", id, ".json");
-        return string.concat(_baseURI(), id, ".json");
+        if (tokenId < 10) return string.concat("00", id);
+        if (tokenId < 100) return string.concat("0", id);
+        return id;
     }
 
     function totalSupply() external view returns (uint256) {
