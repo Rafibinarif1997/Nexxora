@@ -6,10 +6,8 @@ import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
 import {Strings} from "@openzeppelin/contracts/utils/Strings.sol";
 import {MerkleProof} from "@openzeppelin/contracts/utils/cryptography/MerkleProof.sol";
 
-/**
- * @title NEXXORA Genesis
- * @notice 333-piece ERC-721 collection with free Merkle-gated GTD and paid public mint.
- */
+/// @title NEXXORA Genesis
+/// @notice 333-piece ERC-721 collection with free GTD, free public, and team-reserve minting.
 contract NexxoraGenesis is ERC721, Ownable {
     uint256 public constant MAX_SUPPLY = 333;
     uint256 public constant MAX_BATCH_SIZE = 20;
@@ -21,17 +19,22 @@ contract NexxoraGenesis is ERC721, Ownable {
     bytes32 public gtdMerkleRoot;
     bool public gtdMintOpen;
     bool public publicMintOpen;
-    uint256 public publicMintPrice;
+    uint256 public maxGTDPerWallet;
     uint256 public maxPublicPerWallet;
+
+    address public teamReserveWallet;
+    uint256 public teamReserveAllocation;
+    uint256 public teamReserveMinted;
 
     mapping(address => uint256) public gtdMinted;
     mapping(address => uint256) public publicMinted;
 
-    event GTDSettingsUpdated(bytes32 indexed merkleRoot, bool mintOpen);
-    event PublicMintSettingsUpdated(uint256 price, uint256 walletLimit, bool mintOpen);
+    event GTDSettingsUpdated(bytes32 indexed merkleRoot, uint256 walletLimit, bool mintOpen);
+    event PublicMintSettingsUpdated(uint256 walletLimit, bool mintOpen);
+    event TeamReserveSettingsUpdated(address indexed reserveWallet, uint256 allocation);
     event BaseURIUpdated(string newBaseURI);
     event BaseURIFrozen();
-    event Minted(address indexed minter, uint256 quantity, bool isGTD);
+    event Minted(address indexed recipient, uint256 quantity, uint8 indexed mintType);
 
     constructor(string memory initialBaseURI)
         ERC721("NEXXORA Genesis", "NEXXORA")
@@ -41,68 +44,76 @@ contract NexxoraGenesis is ERC721, Ownable {
         _baseTokenURI = initialBaseURI;
     }
 
-    /// @notice Owner configures GTD allowlist root and opens/closes the free GTD phase.
-    /// Leaf format: keccak256(abi.encode(walletAddress, walletAllowance)).
-    function setGTDSettings(bytes32 merkleRoot, bool mintOpen) external onlyOwner {
+    /// @notice Configure GTD Merkle allowlist and per-wallet maximum. Set limit to 0 for no extra cap beyond proof allocation.
+    /// @dev Leaf: keccak256(abi.encode(walletAddress, walletAllowance)).
+    function setGTDSettings(bytes32 merkleRoot, uint256 walletLimit, bool mintOpen) external onlyOwner {
         gtdMerkleRoot = merkleRoot;
+        maxGTDPerWallet = walletLimit;
         gtdMintOpen = mintOpen;
-        emit GTDSettingsUpdated(merkleRoot, mintOpen);
+        emit GTDSettingsUpdated(merkleRoot, walletLimit, mintOpen);
     }
 
-    /// @notice Free GTD mint. Each allowlisted wallet can claim up to its signed allowance.
+    /// @notice GTD users mint free directly to their own wallet.
     function gtdMint(uint256 quantity, uint256 walletAllowance, bytes32[] calldata proof) external {
         require(gtdMintOpen, "GTD mint closed");
         require(quantity > 0, "Invalid quantity");
         require(walletAllowance > 0, "No GTD allocation");
-
         bytes32 leaf = keccak256(abi.encode(msg.sender, walletAllowance));
         require(MerkleProof.verify(proof, gtdMerkleRoot, leaf), "Not GTD allowlisted");
         require(gtdMinted[msg.sender] + quantity <= walletAllowance, "GTD allowance exceeded");
-        _checkSupply(quantity);
-
+        if (maxGTDPerWallet != 0) {
+            require(gtdMinted[msg.sender] + quantity <= maxGTDPerWallet, "GTD wallet limit exceeded");
+        }
+        _checkCommunitySupply(quantity);
         gtdMinted[msg.sender] += quantity;
         _mintSequential(msg.sender, quantity);
-        emit Minted(msg.sender, quantity, true);
+        emit Minted(msg.sender, quantity, 1);
     }
 
-    /// @notice Owner sets paid public mint price, per-wallet limit (0 = unlimited), and phase state.
-    function setPublicMintSettings(uint256 priceWei, uint256 walletLimit, bool mintOpen) external onlyOwner {
-        require(!mintOpen || priceWei > 0, "Set public price first");
-        publicMintPrice = priceWei;
+    /// @notice Owner opens/closes free public mint and sets per-wallet limit. 0 means unlimited.
+    function setPublicMintSettings(uint256 walletLimit, bool mintOpen) external onlyOwner {
         maxPublicPerWallet = walletLimit;
         publicMintOpen = mintOpen;
-        emit PublicMintSettingsUpdated(priceWei, walletLimit, mintOpen);
+        emit PublicMintSettingsUpdated(walletLimit, mintOpen);
     }
 
-    /// @notice Paid public mint. Price is denominated in native ETH on Robinhood Chain.
-    function publicMint(uint256 quantity) external payable {
+    /// @notice Public users mint free directly to their own wallet.
+    function publicMint(uint256 quantity) external {
         require(publicMintOpen, "Public mint closed");
         require(quantity > 0, "Invalid quantity");
-        require(msg.value == publicMintPrice * quantity, "Incorrect payment");
         if (maxPublicPerWallet != 0) {
             require(publicMinted[msg.sender] + quantity <= maxPublicPerWallet, "Wallet limit exceeded");
         }
-        _checkSupply(quantity);
-
+        _checkCommunitySupply(quantity);
         publicMinted[msg.sender] += quantity;
         _mintSequential(msg.sender, quantity);
-        emit Minted(msg.sender, quantity, false);
+        emit Minted(msg.sender, quantity, 2);
     }
 
-    /// @notice Owner-only reserve/team mint, limited to 20 per transaction.
-    function mintBatch(address to, uint256 quantity) external onlyOwner {
-        require(to != address(0), "Invalid recipient");
+    /// @notice Configure the dedicated team reserve wallet and reserved quantity before any mint.
+    function setTeamReserveSettings(address reserveWallet, uint256 allocation) external onlyOwner {
+        require(_nextTokenId == 1, "Minting already started");
+        require(reserveWallet != address(0), "Invalid reserve wallet");
+        require(allocation <= MAX_SUPPLY, "Allocation exceeds supply");
+        teamReserveWallet = reserveWallet;
+        teamReserveAllocation = allocation;
+        emit TeamReserveSettingsUpdated(reserveWallet, allocation);
+    }
+
+    /// @notice Owner mints reserved NFTs directly to the configured team reserve wallet.
+    function teamReserveMint(uint256 quantity) external onlyOwner {
+        require(teamReserveWallet != address(0), "Reserve wallet not set");
         require(quantity > 0 && quantity <= MAX_BATCH_SIZE, "Invalid batch size");
+        require(teamReserveMinted + quantity <= teamReserveAllocation, "Reserve allocation exceeded");
         _checkSupply(quantity);
-        _mintSequential(to, quantity);
-        emit Minted(to, quantity, false);
+        teamReserveMinted += quantity;
+        _mintSequential(teamReserveWallet, quantity);
+        emit Minted(teamReserveWallet, quantity, 3);
     }
 
-    function withdraw(address payable recipient) external onlyOwner {
-        require(recipient != address(0), "Invalid recipient");
-        uint256 amount = address(this).balance;
-        (bool success, ) = recipient.call{value: amount}("");
-        require(success, "Withdraw failed");
+    function _checkCommunitySupply(uint256 quantity) internal view {
+        uint256 reservedRemaining = teamReserveAllocation - teamReserveMinted;
+        require(_nextTokenId + quantity - 1 <= MAX_SUPPLY - reservedRemaining, "Community allocation exhausted");
     }
 
     function _checkSupply(uint256 quantity) internal view {
