@@ -17,20 +17,23 @@ describe("NexxoraGenesis", function () {
     expect(await contract.name()).to.equal("NEXXORA Genesis");
     expect(await contract.symbol()).to.equal("NEXXORA");
     await contract.setPublicMintSettings(0, true);
-    await contract.connect(alice).publicMint(1);
+    await contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") });
     expect(await contract.tokenURI(1)).to.equal(BASE + "001.json");
     expect(await contract.factionOf(1)).to.equal("SOLARIS");
     expect(await contract.factionOf(112)).to.equal("UMBRA");
     expect(await contract.factionOf(223)).to.equal("VORTEX");
   });
 
-  it("allows a valid GTD wallet to mint free to itself", async function () {
+  it("charges 0.0005 ETH per GTD NFT and mints directly to the allowlisted wallet", async function () {
     const allowance = 2;
     const leaf = ethers.keccak256(
       ethers.AbiCoder.defaultAbiCoder().encode(["address", "uint256"], [alice.address, allowance])
     );
     await contract.setGTDSettings(leaf, 0, true);
-    await contract.connect(alice).gtdMint(2, allowance, []);
+    await expect(contract.connect(alice).gtdMint(1, allowance, [], { value: ethers.parseEther("0.0004") })).to.be.revertedWith("Incorrect mint payment");
+    await expect(contract.connect(alice).gtdMint(1, allowance, [], { value: ethers.parseEther("0.0006") })).to.be.revertedWith("Incorrect mint payment");
+    await contract.connect(alice).gtdMint(2, allowance, [], { value: ethers.parseEther("0.001") });
+    expect(await ethers.provider.getBalance(await contract.getAddress())).to.equal(ethers.parseEther("0.001"));
     expect(await contract.ownerOf(1)).to.equal(alice.address);
     expect(await contract.ownerOf(2)).to.equal(alice.address);
     expect(await contract.gtdMinted(alice.address)).to.equal(2);
@@ -42,9 +45,9 @@ describe("NexxoraGenesis", function () {
       ethers.AbiCoder.defaultAbiCoder().encode(["address", "uint256"], [bob.address, allowance])
     );
     await contract.setGTDSettings(leaf, 0, true);
-    await expect(contract.connect(alice).gtdMint(1, allowance, [])).to.be.revertedWith("Not GTD allowlisted");
+    await expect(contract.connect(alice).gtdMint(1, allowance, [], { value: ethers.parseEther("0.0005") })).to.be.revertedWith("Not GTD allowlisted");
     await contract.setGTDSettings(leaf, 0, false);
-    await expect(contract.connect(bob).gtdMint(1, allowance, [])).to.be.revertedWith("GTD mint closed");
+    await expect(contract.connect(bob).gtdMint(1, allowance, [], { value: ethers.parseEther("0.0005") })).to.be.revertedWith("GTD mint closed");
   });
 
   it("enforces GTD allowance and the 20-token batch cap", async function () {
@@ -53,8 +56,8 @@ describe("NexxoraGenesis", function () {
       ethers.AbiCoder.defaultAbiCoder().encode(["address", "uint256"], [alice.address, allowance])
     );
     await contract.setGTDSettings(leaf, 0, true);
-    await expect(contract.connect(alice).gtdMint(3, allowance, [])).to.be.revertedWith("GTD allowance exceeded");
-    await expect(contract.connect(alice).gtdMint(21, 30, [])).to.be.revertedWith("Invalid batch size");
+    await expect(contract.connect(alice).gtdMint(3, allowance, [], { value: ethers.parseEther("0.0015") })).to.be.revertedWith("GTD allowance exceeded");
+    await expect(contract.connect(alice).gtdMint(21, 30, [], { value: ethers.parseEther("0.0105") })).to.be.revertedWith("Invalid batch size");
   });
 
   it("charges 0.001 ETH per public NFT, mints to the caller, and enforces wallet limit", async function () {
@@ -94,7 +97,7 @@ describe("NexxoraGenesis", function () {
     await contract.teamReserveMint(20);
     expect(await contract.totalSupply()).to.equal(333);
     expect(await contract.ownerOf(333)).to.equal(owner.address);
-    await expect(contract.connect(alice).publicMint(1)).to.be.revertedWith("Community allocation exhausted");
+    await expect(contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") })).to.be.revertedWith("Community allocation exhausted");
   });
 
   it("restricts reserve mint to owner and enforces reserve allocation", async function () {
@@ -111,7 +114,7 @@ describe("NexxoraGenesis", function () {
   it("allows base URI updates until frozen", async function () {
     await contract.setBaseURI("ipfs://example/");
     await contract.setPublicMintSettings(0, true);
-    await contract.connect(alice).publicMint(1);
+    await contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") });
     await contract.freezeBaseURI();
     await expect(contract.setBaseURI("ipfs://changed/")).to.be.revertedWith("Base URI is frozen");
   });
