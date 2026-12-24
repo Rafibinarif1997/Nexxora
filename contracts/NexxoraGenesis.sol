@@ -3,6 +3,7 @@ pragma solidity ^0.8.24;
 
 import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.sol";
 import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
+import {Strings} from "@openzeppelin/contracts/utils/Strings.sol";
 
 /**
  * @title NEXXORA Genesis
@@ -40,6 +41,15 @@ contract NexxoraGenesis is ERC721, Ownable {
             _safeMint(to, tokenId);
             unchecked { ++i; }
         }
+    }
+
+    /// @notice OpenSea-compatible metadata URI using the repository's 001.json ... 333.json filenames.
+    function tokenURI(uint256 tokenId) public view override returns (string memory) {
+        _requireOwned(tokenId);
+        string memory id = Strings.toString(tokenId);
+        if (tokenId < 10) return string.concat(_baseURI(), "00", id, ".json");
+        if (tokenId < 100) return string.concat(_baseURI(), "0", id, ".json");
+        return string.concat(_baseURI(), id, ".json");
     }
 
     /// @notice Number of NFTs minted so far.
