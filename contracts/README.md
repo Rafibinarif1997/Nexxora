@@ -10,7 +10,7 @@
 
 ## Mint design
 
-All mint phases are free. Minters pay only the network gas fee.
+GTD mint is free. Public mint costs **0.001 ETH per NFT** (plus network gas). Team reserve mint is free.
 
 ### 1. GTD mint
 - Owner sets the GTD Merkle root and opens/closes the phase with `setGTDSettings(root, walletLimit, open)`.
@@ -20,10 +20,12 @@ All mint phases are free. Minters pay only the network gas fee.
 - The proof allowance and optional wallet limit are enforced on-chain.
 
 ### 2. Public mint
-- Owner opens/closes the free public phase with `setPublicMintSettings(walletLimit, open)`.
-- Any wallet can call `publicMint(quantity)` while the phase is open.
+- Owner opens/closes the public phase with `setPublicMintSettings(walletLimit, open)`.
+- Price: **0.001 ETH per NFT**. For example, 2 NFTs require exactly 0.002 ETH (plus gas).
+- Any wallet can call `publicMint(quantity)` while the phase is open and attach the exact payment.
 - NFTs are minted directly to the caller's wallet.
 - Wallet limit 0 means unlimited.
+- Public mint proceeds remain in the contract until the owner calls `withdrawProceeds()`; proceeds are sent to the contract owner.
 
 ### 3. Team reserve
 - Before the first mint, the deployment script configures the team wallet as `0xe5caE2EAeDd01F392C141d381a36Ed1DbCfE1D8b` and reserves exactly **20 NFTs**.
@@ -38,7 +40,7 @@ All three phases share the hard cap of 333. The team reserve quantity is configu
 - Configure public wallet limit and phase state.
 - Configure the team reserve wallet and allocation before any mint.
 - Update metadata base URI until permanently frozen.
-- No paid mint, payment withdrawal, royalty, transfer tax, or transfer lock.
+- Public mint payment is 0.001 ETH per NFT; owner can withdraw accumulated proceeds. No royalty, transfer tax, or transfer lock.
 
 ## Robinhood Chain mainnet
 - Chain ID: `4663`
