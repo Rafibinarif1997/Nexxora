@@ -6,6 +6,7 @@ on:
     paths:
       - "contracts/contracts/NexxoraGenesis.sol"
       - "scripts/generate-evolution-assets.mjs"
+      - ".github/workflows/generate-evolution-assets.yml"
 
 permissions:
   contents: write
