@@ -30,3 +30,5 @@ jobs:
         run: npm install
       - name: Compile Solidity contract
         run: npx hardhat compile
+      - name: Run contract tests
+        run: npx hardhat test
