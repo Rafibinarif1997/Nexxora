@@ -17,7 +17,7 @@
     <section class="collection-hero">
       <p class="eyebrow">NEXORA GENESIS UNIVERSE / 001—333</p>
       <h1>THE <em>COLLECTION</em></h1>
-      <p class="collection-intro">333 Genesis identities. One evolving universe. Explore the official collection as artwork and metadata are released.</p>
+      <p class="collection-intro">333 Genesis identities. One evolving universe. Explore all 333 Genesis identities. Search, filter by faction or rarity, and inspect each character’s traits.</p>
       <div class="collection-stats">
         <div><strong id="total-count">333</strong><span>GENESIS SUPPLY</span></div>
         <div><strong id="loaded-count">—</strong><span>METADATA LOADED</span></div>
@@ -33,6 +33,14 @@
         <option value="UMBRA">UMBRA</option>
         <option value="VORTEX">VORTEX</option>
       </select>
+      <select id="rarity-filter" aria-label="Filter by rarity">
+        <option value="all">All rarities</option>
+        <option value="Common">Common</option>
+        <option value="Uncommon">Uncommon</option>
+        <option value="Rare">Rare</option>
+        <option value="Epic">Epic</option>
+        <option value="Legendary">Legendary</option>
+      </select>
       <select id="sort-filter" aria-label="Sort collection">
         <option value="id-asc">Token ID: low to high</option>
         <option value="id-desc">Token ID: high to low</option>
@@ -44,8 +52,8 @@
     <section class="nft-grid" id="nft-grid" aria-label="NEXORA Genesis NFTs"></section>
     <div class="collection-empty" id="collection-empty" hidden>
       <span class="empty-mark">N</span>
-      <h2>THE ARCHIVE IS PREPARING</h2>
-      <p>Official artwork and verified metadata have not been published yet. Check back as Genesis identities are revealed.</p>
+      <h2>NO MATCHING IDENTITIES</h2>
+      <p>Try another name, token ID, faction or rarity filter.</p>
     </div>
     <div class="collection-pagination" id="collection-pagination" hidden>
       <button class="ghost" id="prev-page" type="button">← PREVIOUS</button>
@@ -67,6 +75,6 @@
     </div>
   </dialog>
   <footer><span>© <span id="year"></span> NEXORA</span><span>GENESIS COLLECTION · 333</span></footer>
-  <script type="module" src="../../js/nft.js?v=d1f865d"></script>
+  <script type="module" src="../../js/nft.js?v=rarity-filter-1"></script>
 </body>
 </html>
