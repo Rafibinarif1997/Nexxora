@@ -9,3 +9,21 @@
 
 /* Live mission hub */
 .mission-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:17px;border:1px solid var(--line);margin:18px 0;background:#101217}.mission-controls label,.admin-sync label{font:9px var(--mono);letter-spacing:.12em;color:var(--gold)}.mission-controls input,.mission-controls select,.mission-submit textarea,.admin-sync input{background:#0b0d11;border:1px solid #383b43;color:#eee;padding:12px;font:11px var(--mono);min-height:42px}.mission-controls input{width:190px}.mission-controls select{min-width:170px}.mission-progress-note{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0 25px;font:9px var(--mono);color:var(--muted)}.mission-progress-note b{color:var(--gold);letter-spacing:.1em;margin-right:10px}.mission-loading{padding:28px;border:1px solid var(--line);color:var(--muted);font:11px var(--mono)}.live-mission{min-height:290px}.mission-submit{margin-top:17px;border-top:1px solid var(--line);padding-top:13px}.mission-submit summary{cursor:pointer;color:var(--gold);font:9px var(--mono);letter-spacing:.1em}.mission-submit textarea{width:100%;min-height:82px;resize:vertical;margin:12px 0}.mission-submit button,.admin-head button,.admin-sync button{min-height:40px;padding:0 15px}.admin-panel{margin-top:35px;padding:24px;border:1px solid #806b43;background:#111319}.admin-head{display:flex;justify-content:space-between;gap:18px;align-items:center}.admin-head h2{font-size:25px;margin:5px 0}.admin-head p:not(.eyebrow){font-size:11px;color:var(--muted)}.review-item{display:flex;justify-content:space-between;gap:15px;padding:15px 0;border-top:1px solid var(--line);font-size:11px}.review-item p,.review-item small{color:var(--muted);line-height:1.7;overflow-wrap:anywhere}.review-actions{display:flex;gap:8px;align-items:center;flex-shrink:0}.review-actions button{background:transparent;border:1px solid var(--line);color:var(--gold);padding:8px 10px;font:9px var(--mono);cursor:pointer}.admin-sync{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px;margin-top:15px}.admin-sync input{width:150px}@media(max-width:600px){.mission-controls{align-items:stretch}.mission-controls label{width:100%}.mission-controls input,.mission-controls select{width:100%}.admin-head,.review-item{align-items:flex-start;flex-direction:column}.review-actions{width:100%}.review-actions button{flex:1}.mission-progress-note{line-height:2}}
+
+/* Automatic on-chain NFT discovery */
+.owned-nfts{margin:22px 0 28px;padding:24px;border:1px solid #655238;background:linear-gradient(120deg,#17150f,#101217 65%)}
+.owned-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.owned-heading h2{font-size:clamp(20px,3vw,30px);letter-spacing:-.04em;margin:5px 0 0}
+#nft-scan-status{font:9px var(--mono);letter-spacing:.1em;color:var(--gold);text-align:right}
+.owned-nft-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.nft-empty{grid-column:1/-1;padding:28px 16px;border:1px dashed #48433a;text-align:center;color:#d4b77c;font:11px var(--mono);letter-spacing:.06em;line-height:2}
+.nft-empty small{color:var(--muted);font:10px var(--mono)}
+.owned-nft{min-width:0;border:1px solid var(--line);background:#0b0d11;padding:10px}
+.owned-nft>a:first-child{display:block;aspect-ratio:1;background:#12151b}
+.owned-nft img{width:100%;height:100%;object-fit:contain}
+.owned-nft>div{display:grid;gap:7px;padding:10px 2px 2px}
+.owned-nft b{font:10px var(--mono);color:#eee;overflow-wrap:anywhere}
+.owned-nft span,.nft-explorer-link{font:8px var(--mono);letter-spacing:.08em;color:var(--gold)}
+.nft-explorer-link{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.owned-nft-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.owned-nfts{padding:16px}.owned-heading{align-items:flex-start;flex-direction:column}.owned-nft-list{grid-template-columns:repeat(2,minmax(0,1fr))}#nft-scan-status{text-align:left}}
