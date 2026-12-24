@@ -47,7 +47,7 @@ All three phases share the hard cap of 333. The team reserve quantity is configu
 - Explorer: `https://robinhoodchain.blockscout.com`
 
 ## Compile and deploy
-The repository includes a GitHub Actions workflow that compiles the contract and runs automated tests whenever contract files change. No private key is needed to compile or test.
+The repository includes a GitHub Actions workflow that compiles the contract and runs automated tests whenever contract files change. No private key is needed to compile or test. The CI runner uses Node.js 22 for the current Hardhat toolchain.
 
 A separate `Deploy NEXXORA to Robinhood Mainnet` workflow is manual-only. Before running it, add the deployer wallet's private key as the repository Actions secret named `DEPLOYER_PRIVATE_KEY` (Settings → Secrets and variables → Actions → New repository secret). The workflow checks that the signer matches the configured deployer address and that the RPC reports chain ID `4663`; it then deploys and configures the 20-NFT reserve. Never paste the private key into chat or commit it.
 
