@@ -57,22 +57,40 @@ describe("NexxoraGenesis", function () {
     await expect(contract.connect(alice).gtdMint(21, 30, [])).to.be.revertedWith("Invalid batch size");
   });
 
-  it("allows free public mint directly to the caller and enforces wallet limit", async function () {
+  it("charges 0.001 ETH per public NFT, mints to the caller, and enforces wallet limit", async function () {
     await contract.setPublicMintSettings(2, true);
-    await contract.connect(alice).publicMint(2);
+    await expect(contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.0009") }))
+      .to.be.revertedWith("Incorrect mint payment");
+    await expect(contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.0011") }))
+      .to.be.revertedWith("Incorrect mint payment");
+    await contract.connect(alice).publicMint(2, { value: ethers.parseEther("0.002") });
     expect(await contract.ownerOf(1)).to.equal(alice.address);
     expect(await contract.publicMinted(alice.address)).to.equal(2);
-    await expect(contract.connect(alice).publicMint(1)).to.be.revertedWith("Wallet limit exceeded");
+    await expect(contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") })).to.be.revertedWith("Wallet limit exceeded");
+    expect(await ethers.provider.getBalance(await contract.getAddress())).to.equal(ethers.parseEther("0.002"));
+  });
+
+  it("allows only the owner to withdraw public mint proceeds", async function () {
+    await contract.setPublicMintSettings(0, true);
+    await contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") });
+    await expect(contract.connect(alice).withdrawProceeds()).to.be.revertedWithCustomError(contract, "OwnableUnauthorizedAccount");
+    const before = await ethers.provider.getBalance(owner.address);
+    const tx = await contract.withdrawProceeds();
+    const receipt = await tx.wait();
+    const gas = receipt.gasUsed * receipt.gasPrice;
+    const after = await ethers.provider.getBalance(owner.address);
+    expect(after - before + gas).to.equal(ethers.parseEther("0.001"));
+    expect(await ethers.provider.getBalance(await contract.getAddress())).to.equal(0);
   });
 
   it("keeps the 20 reserved NFTs unavailable to community mint", async function () {
     await contract.setPublicMintSettings(0, true);
     for (let i = 0; i < 15; i++) {
-      await contract.connect(alice).publicMint(20);
+      await contract.connect(alice).publicMint(20, { value: ethers.parseEther("0.02") });
     }
-    await contract.connect(alice).publicMint(13);
+    await contract.connect(alice).publicMint(13, { value: ethers.parseEther("0.013") });
     expect(await contract.totalSupply()).to.equal(313);
-    await expect(contract.connect(alice).publicMint(1)).to.be.revertedWith("Community allocation exhausted");
+    await expect(contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") })).to.be.revertedWith("Community allocation exhausted");
     await contract.teamReserveMint(20);
     expect(await contract.totalSupply()).to.equal(333);
     expect(await contract.ownerOf(333)).to.equal(owner.address);
@@ -99,9 +117,9 @@ describe("NexxoraGenesis", function () {
   });
 
   it("rejects invalid batch sizes and mints while public phase is closed", async function () {
-    await expect(contract.connect(alice).publicMint(1)).to.be.revertedWith("Public mint closed");
+    await expect(contract.connect(alice).publicMint(1, { value: ethers.parseEther("0.001") })).to.be.revertedWith("Public mint closed");
     await contract.setPublicMintSettings(0, true);
-    await expect(contract.connect(alice).publicMint(0)).to.be.revertedWith("Invalid batch size");
-    await expect(contract.connect(alice).publicMint(21)).to.be.revertedWith("Invalid batch size");
+    await expect(contract.connect(alice).publicMint(0, { value: 0 })).to.be.revertedWith("Invalid batch size");
+    await expect(contract.connect(alice).publicMint(21, { value: ethers.parseEther("0.021") })).to.be.revertedWith("Invalid batch size");
   });
 });
