@@ -56,7 +56,7 @@ contract NexxoraGenesis is ERC721, Ownable {
     /// @notice GTD users mint free directly to their own wallet.
     function gtdMint(uint256 quantity, uint256 walletAllowance, bytes32[] calldata proof) external {
         require(gtdMintOpen, "GTD mint closed");
-        require(quantity > 0, "Invalid quantity");
+        require(quantity > 0 && quantity <= MAX_BATCH_SIZE, "Invalid batch size");
         require(walletAllowance > 0, "No GTD allocation");
         bytes32 leaf = keccak256(abi.encode(msg.sender, walletAllowance));
         require(MerkleProof.verify(proof, gtdMerkleRoot, leaf), "Not GTD allowlisted");
@@ -80,7 +80,7 @@ contract NexxoraGenesis is ERC721, Ownable {
     /// @notice Public users mint free directly to their own wallet.
     function publicMint(uint256 quantity) external {
         require(publicMintOpen, "Public mint closed");
-        require(quantity > 0, "Invalid quantity");
+        require(quantity > 0 && quantity <= MAX_BATCH_SIZE, "Invalid batch size");
         if (maxPublicPerWallet != 0) {
             require(publicMinted[msg.sender] + quantity <= maxPublicPerWallet, "Wallet limit exceeded");
         }
