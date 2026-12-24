@@ -46,6 +46,7 @@ connectButton?.addEventListener("click", async () => {
   try {
     connectedAccount = await connectWallet();
     renderWallet();
+    window.dispatchEvent(new CustomEvent("nexora:wallet", { detail: { account: connectedAccount } }));
     notify("Wallet connected. No transactions have been requested.");
   } catch (error) {
     notify(error?.message || "Wallet connection was cancelled.");
@@ -58,6 +59,7 @@ connectButton?.addEventListener("click", async () => {
 watchWallet((account) => {
   connectedAccount = account;
   renderWallet();
+  window.dispatchEvent(new CustomEvent("nexora:wallet", { detail: { account } }));
   notify(account ? "Wallet account changed." : "Wallet disconnected.");
 });
 
