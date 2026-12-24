@@ -9,7 +9,41 @@ async function call(body){const r=await fetch(API,{method:body?"POST":"GET",head
 async function auth(intent,payload){const c=await call({action:"challenge",intent,wallet:account,payload});const signature=await window.ethereum.request({method:"personal_sign",params:[c.message,account]});return{message:c.message,signature,payload};}
 function escape(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function walletUI(){$("#mission-wallet-state").textContent=account?shortenAddress(account).toUpperCase():"WALLET NOT CONNECTED";$("#mission-wallet-help").textContent=account?"Wallet connected. NFT ownership is checked on Robinhood Chain.":"Connect the wallet that currently owns your Genesis NFT.";$("#mission-connect").textContent=account?"CHANGE WALLET":"CONNECT WALLET";$("#admin-panel").hidden=account?.toLowerCase()!==OWNER;}
-async function detectGenesisNFTs(wallet){const select=$("#token-id");select.disabled=true;select.innerHTML='<option value="">Scanning Robinhood Chain…</option>';ownedTokenIds=[];try{const url=`https://robinhoodchain.blockscout.com/api/v2/tokens/${CONFIG.nft.contractAddress}/instances?holder_address_hash=${encodeURIComponent(wallet)}&items_count=100`;const r=await fetch(url,{headers:{accept:"application/json"},cache:"no-store"});if(!r.ok)throw Error("Blockscout HTTP "+r.status);const d=await r.json();if(!Array.isArray(d.items))throw Error("Unexpected Blockscout response");ownedTokenIds=d.items.map(x=>Number(x.id||x.token_id)).filter(id=>Number.isInteger(id)&&id>=1&&id<=333).sort((a,b)=>a-b);select.innerHTML=ownedTokenIds.length?ownedTokenIds.map(id=>`<option value="${id}">NEXXORA Genesis #${String(id).padStart(3,"0")}</option>`).join(""):'<option value="">NO NEXXORA NFT FOUND</option>';select.disabled=!ownedTokenIds.length;if(ownedTokenIds.length)await refreshProgress();else showProgress(null);}catch(e){select.innerHTML='<option value="">Could not detect NFTs — refresh</option>';toast("NFT scan failed: "+e.message);}}
+async function detectGenesisNFTs(wallet){
+  const select=$("#token-id");
+  select.disabled=true;
+  select.innerHTML='<option value="">Scanning Robinhood Chain…</option>';
+  ownedTokenIds=[];
+  try{
+    const base=`https://robinhoodchain.blockscout.com/api/v2/tokens/${CONFIG.nft.contractAddress}/instances`;
+    let url=`${base}?holder_address_hash=${encodeURIComponent(wallet)}&items_count=100`;
+    const found=new Set();
+    for(let page=0;url&&page<10;page++){
+      let response;
+      try{response=await fetch(url,{headers:{accept:"application/json"},cache:"no-store"});}
+      catch(e){throw new Error("Cannot reach Robinhood Chain explorer. Check connection or retry.");}
+      if(!response.ok)throw new Error(`Explorer API error (HTTP ${response.status}).`);
+      let data;
+      try{data=await response.json();}catch{throw new Error("Explorer returned an invalid response.");}
+      if(!Array.isArray(data.items))throw new Error(data.message||data.error||"Explorer response did not include NFT holdings.");
+      for(const item of data.items){
+        const id=Number(item.id||item.token_id);
+        if(Number.isInteger(id)&&id>=1&&id<=CONFIG.nft.maxSupply)found.add(id);
+      }
+      const cursor=data.next_page_params;
+      url=cursor?`${base}?${new URLSearchParams({holder_address_hash:wallet,items_count:"100",...Object.fromEntries(Object.entries(cursor).map(([k,v])=>[k,String(v)]))})}`:null;
+    }
+    ownedTokenIds=[...found].sort((a,b)=>a-b);
+    select.innerHTML=ownedTokenIds.length?ownedTokenIds.map(id=>`<option value="${id}">NEXXORA Genesis #${String(id).padStart(3,"0")}</option>`).join(""):'<option value="">NO NEXXORA NFT FOUND IN THIS WALLET</option>';
+    select.disabled=!ownedTokenIds.length;
+    if(ownedTokenIds.length)await refreshProgress();else showProgress(null);
+  }catch(e){
+    select.innerHTML='<option value="">NFT scan failed — tap refresh</option>';
+    select.disabled=true;
+    showProgress(null);
+    toast("NFT scan error: "+e.message);
+  }
+}
 function showProgress(p){$("#points-balance").textContent=p?String(p.points):"—";$("#evolution-level").textContent=p?"LEVEL "+p.evolution_level:"—";const level=Number(p?.evolution_level||1),cost=[100,250,500,1000][level-1];$("#upgrade-cost").textContent=cost?cost.toLocaleString()+" POINTS":"MAX LEVEL";$("#upgrade-nft").disabled=!account||!p||!cost||Number(p.points)<cost;$("#upgrade-help").textContent=!p?"Connect a wallet and select a Genesis NFT.":!cost?"This NFT reached its final Evolution Level.":Number(p.points)<cost?`You need ${cost-Number(p.points)} more Points for the next Evolution.`:"Your NFT is ready to evolve. Points will be deducted when you upgrade.";}
 async function refreshProgress(){if(!account||!ownedTokenIds.includes(Number($("#token-id").value)))return;const tokenId=Number($("#token-id").value),signed=await auth("upgrade",{tokenId}),d=await call({action:"balance",...signed});showProgress(d.progress);}
 async function upgradeNFT(){const tokenId=Number($("#token-id").value);if(!ownedTokenIds.includes(tokenId))throw Error("Select an NFT owned by this wallet.");$("#upgrade-nft").disabled=true;toast("Preparing Evolution transaction…");const signed=await auth("upgrade",{tokenId});const d=await call({action:"upgrade",...signed});showProgress({points:d.result?.pointsBalance??0,evolution_level:d.level});toast(`NFT #${tokenId} evolved to Level ${d.level}. Transaction: ${d.transactionHash}`);}
