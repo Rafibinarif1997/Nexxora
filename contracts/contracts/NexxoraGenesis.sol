@@ -11,6 +11,7 @@ import {MerkleProof} from "@openzeppelin/contracts/utils/cryptography/MerkleProo
 contract NexxoraGenesis is ERC721, Ownable {
     uint256 public constant MAX_SUPPLY = 333;
     uint256 public constant MAX_BATCH_SIZE = 20;
+    uint256 public constant GTD_MINT_PRICE = 0.0005 ether;
     uint256 public constant PUBLIC_MINT_PRICE = 0.001 ether;
 
     uint256 private _nextTokenId = 1;
@@ -54,10 +55,11 @@ contract NexxoraGenesis is ERC721, Ownable {
         emit GTDSettingsUpdated(merkleRoot, walletLimit, mintOpen);
     }
 
-    /// @notice GTD users mint free directly to their own wallet.
-    function gtdMint(uint256 quantity, uint256 walletAllowance, bytes32[] calldata proof) external {
+    /// @notice GTD users mint directly to their own wallet for 0.0005 ETH per NFT.
+    function gtdMint(uint256 quantity, uint256 walletAllowance, bytes32[] calldata proof) external payable {
         require(gtdMintOpen, "GTD mint closed");
         require(quantity > 0 && quantity <= MAX_BATCH_SIZE, "Invalid batch size");
+        require(msg.value == GTD_MINT_PRICE * quantity, "Incorrect mint payment");
         require(walletAllowance > 0, "No GTD allocation");
         bytes32 leaf = keccak256(abi.encode(msg.sender, walletAllowance));
         require(MerkleProof.verify(proof, gtdMerkleRoot, leaf), "Not GTD allowlisted");
