@@ -1,0 +1,4 @@
+project_id = "sncucqxtjkyzwndjkujj"
+
+[functions.nexxora-missions]
+verify_jwt = false
