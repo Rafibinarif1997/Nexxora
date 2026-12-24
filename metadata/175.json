@@ -1,0 +1,35 @@
+{
+  "name": "Striker Nyx Mirage",
+  "description": "Striker Nyx Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/175.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Neural Helm"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Mono Scanner"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Reactive Fiber"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Solar Flare"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Noctis"
+    }
+  ]
+}

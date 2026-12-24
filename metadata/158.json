@@ -1,0 +1,35 @@
+{
+  "name": "Specter Morrow Protocol",
+  "description": "Specter Morrow Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/158.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "UMBRA"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Hood"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Prism Eyes"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Quantum Plate"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Stellar Dust"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Phantom"
+    }
+  ]
+}

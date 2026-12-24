@@ -1,0 +1,35 @@
+{
+  "name": "Cipher Flux Zero",
+  "description": "Cipher Flux Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/228.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Spectral Sight"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Carbon Weave"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Shadow Veil"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Ion"
+    }
+  ]
+}

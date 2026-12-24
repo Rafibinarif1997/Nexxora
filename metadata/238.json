@@ -1,0 +1,35 @@
+{
+  "name": "Striker Pulse Protocol",
+  "description": "Striker Pulse Protocol is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/238.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Hood"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Void Gaze"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Ceramic Alloy"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Ancient Signal"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Axiom"
+    }
+  ]
+}

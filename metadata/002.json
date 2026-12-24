@@ -1,0 +1,35 @@
+{
+  "name": "Warden Flare Apex",
+  "description": "Warden Flare Apex is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/002.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "SOLARIS"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Halo"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Prism Eyes"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Quantum Plate"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Stellar Dust"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Astra"
+    }
+  ]
+}

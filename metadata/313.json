@@ -1,0 +1,35 @@
+{
+  "name": "Echo Axiom Reforged",
+  "description": "Echo Axiom Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+  "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/313.svg",
+  "attributes": [
+    {
+      "trait_type": "Faction",
+      "value": "VORTEX"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Headgear",
+      "value": "Exo Shell"
+    },
+    {
+      "trait_type": "Optics",
+      "value": "Mono Scanner"
+    },
+    {
+      "trait_type": "Armor",
+      "value": "Reactive Fiber"
+    },
+    {
+      "trait_type": "Aura",
+      "value": "Solar Flare"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Quanta"
+    }
+  ]
+}
