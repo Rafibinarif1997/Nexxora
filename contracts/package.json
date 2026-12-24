@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "compile": "hardhat compile",
-    "deploy:robinhood": "hardhat run scripts/deploy.js --network robinhood"
+    "deploy:robinhood": "hardhat run scripts/deploy.js --network robinhood",
+    "test": "hardhat test"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
