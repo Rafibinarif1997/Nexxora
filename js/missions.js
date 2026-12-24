@@ -14,8 +14,8 @@ async function detectGenesisNFTs(wallet){
  const select=$("#token-id");select.disabled=true;select.innerHTML='<option value="">Scanning Robinhood Chain…</option>';ownedTokenIds=[];
  try{
   const url=`https://robinhoodchain.blockscout.com/api/v2/tokens/${CONFIG.nft.contractAddress}/instances?holder_address_hash=${encodeURIComponent(wallet)}&items_count=100`;
-  const response=await fetch(url,{headers:{accept:"application/json"}});if(!response.ok)throw Error("NFT scan unavailable");
-  const data=await response.json();ownedTokenIds=(data.items||[]).map(x=>Number(x.id||x.token_id)).filter(id=>Number.isInteger(id)&&id>=1&&id<=CONFIG.nft.maxSupply).sort((a,b)=>a-b);
+  const response=await fetch(url,{headers:{accept:"application/json"},cache:"no-store"});if(!response.ok){const detail=(await response.text()).slice(0,180);throw Error(`Blockscout HTTP ${response.status}${detail?": "+detail:""}`);}
+  const data=await response.json();if(!Array.isArray(data.items))throw Error("Unexpected Blockscout response format");ownedTokenIds=(data.items||[]).map(x=>Number(x.id||x.token_id)).filter(id=>Number.isInteger(id)&&id>=1&&id<=CONFIG.nft.maxSupply).sort((a,b)=>a-b);
   select.innerHTML=ownedTokenIds.length?ownedTokenIds.map(id=>`<option value="${id}">NEXXORA Genesis #${String(id).padStart(3,"0")}</option>`).join(""):'<option value="">NO NEXXORA NFT FOUND</option>';
   select.disabled=ownedTokenIds.length===0;
  }catch(e){select.innerHTML='<option value="">Could not detect NFTs — refresh</option>';toast("NFT scan failed: "+e.message);}
