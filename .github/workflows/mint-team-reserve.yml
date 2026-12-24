@@ -1,0 +1,46 @@
+name: Mint NEXXORA Team Reserve NFTs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexxora-team-reserve-mint
+  cancel-in-progress: false
+
+jobs:
+  mint-team-reserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: contracts
+    env:
+      DEPLOYER_PRIVATE_KEY: ${{ secrets.DEPLOYER_PRIVATE_KEY }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check deployment secret
+        shell: bash
+        run: |
+          if [ -z "$DEPLOYER_PRIVATE_KEY" ]; then
+            echo "::error::DEPLOYER_PRIVATE_KEY secret is missing."
+            exit 1
+          fi
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Compile contract
+        run: npx hardhat compile
+
+      - name: Verify and mint remaining team reserve NFTs
+        run: npx hardhat run scripts/mint-team-reserve.js --network robinhood
