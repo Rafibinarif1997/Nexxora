@@ -47,7 +47,7 @@ describe("NexxoraGenesis", function () {
       .to.be.revertedWithCustomError(contract, "OwnableUnauthorizedAccount");
     await expect(contract.setTokenLevel(1, 1)).to.be.revertedWith("Invalid evolution level");
     await expect(contract.setTokenLevel(1, 6)).to.be.revertedWith("Invalid evolution level");
-    await expect(contract.setTokenLevel(2, 2)).to.be.revertedWith("ERC721: invalid token ID");
+    await expect(contract.setTokenLevel(2, 2)).to.be.revertedWithCustomError(contract, "ERC721NonexistentToken").withArgs(2);
   });
 
   it("keeps evolution level when the NFT is transferred", async function () {
