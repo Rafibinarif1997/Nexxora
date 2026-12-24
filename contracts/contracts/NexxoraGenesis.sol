@@ -11,6 +11,7 @@ import {MerkleProof} from "@openzeppelin/contracts/utils/cryptography/MerkleProo
 contract NexxoraGenesis is ERC721, Ownable {
     uint256 public constant MAX_SUPPLY = 333;
     uint256 public constant MAX_BATCH_SIZE = 20;
+    uint256 public constant PUBLIC_MINT_PRICE = 0.001 ether;
 
     uint256 private _nextTokenId = 1;
     string private _baseTokenURI;
@@ -70,17 +71,18 @@ contract NexxoraGenesis is ERC721, Ownable {
         emit Minted(msg.sender, quantity, 1);
     }
 
-    /// @notice Owner opens/closes free public mint and sets per-wallet limit. 0 means unlimited.
+    /// @notice Owner opens/closes paid public mint and sets per-wallet limit. 0 means unlimited.
     function setPublicMintSettings(uint256 walletLimit, bool mintOpen) external onlyOwner {
         maxPublicPerWallet = walletLimit;
         publicMintOpen = mintOpen;
         emit PublicMintSettingsUpdated(walletLimit, mintOpen);
     }
 
-    /// @notice Public users mint free directly to their own wallet.
-    function publicMint(uint256 quantity) external {
+    /// @notice Public users mint directly to their own wallet for 0.001 ETH per NFT.
+    function publicMint(uint256 quantity) external payable {
         require(publicMintOpen, "Public mint closed");
         require(quantity > 0 && quantity <= MAX_BATCH_SIZE, "Invalid batch size");
+        require(msg.value == PUBLIC_MINT_PRICE * quantity, "Incorrect mint payment");
         if (maxPublicPerWallet != 0) {
             require(publicMinted[msg.sender] + quantity <= maxPublicPerWallet, "Wallet limit exceeded");
         }
@@ -109,6 +111,14 @@ contract NexxoraGenesis is ERC721, Ownable {
         teamReserveMinted += quantity;
         _mintSequential(teamReserveWallet, quantity);
         emit Minted(teamReserveWallet, quantity, 3);
+    }
+
+    /// @notice Withdraw accumulated public mint proceeds to the contract owner.
+    function withdrawProceeds() external onlyOwner {
+        uint256 amount = address(this).balance;
+        require(amount > 0, "No proceeds to withdraw");
+        (bool success, ) = payable(owner()).call{value: amount}("");
+        require(success, "Withdrawal failed");
     }
 
     function _checkCommunitySupply(uint256 quantity) internal view {
