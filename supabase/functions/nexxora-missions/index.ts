@@ -91,20 +91,26 @@ Deno.serve(async (req:Request)=>{
       const raw=Number(await publicClient.readContract({address:CONTRACT,abi:ABI,functionName:"tokenLevel",args:[BigInt(tokenId)]}));
       const level=raw===0?1:raw;
       if(target<=level) return reply({verifiedMissions:uniqueCount,currentLevel:level,targetLevel:target,evolution:"not_due"});
-      const privateKey=Deno.env.get("NEXXORA_SIGNER_PRIVATE_KEY");
-      if(!privateKey) return reply({error:"NEXXORA_SIGNER_PRIVATE_KEY secret is not configured"},503);
-      const account=privateKeyToAccount(privateKey as `0x${string}`);
-      if(getAddress(account.address)!==owner) return reply({error:"Evolution signer is not the contract owner"},500);
-      const walletClient=createWalletClient({account,transport:http(RPC)});
-      let lastHash="";
-      for(let nextLevel=level+1;nextLevel<=target;nextLevel++){
-        const hash=await walletClient.writeContract({address:CONTRACT,abi:ABI,functionName:"setTokenLevel",args:[BigInt(tokenId),nextLevel]});
-        const receipt=await publicClient.waitForTransactionReceipt({hash});
-        if(receipt.status!=="success") throw new Error("Evolution transaction reverted");
-        await db("nexxora_evolution_events",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({token_id:tokenId,wallet_address:holder,previous_level:nextLevel-1,new_level:nextLevel,verified_mission_count:uniqueCount,transaction_hash:hash})});
-        lastHash=hash;
-      }
-      return reply({verifiedMissions:uniqueCount,previousLevel:level,newLevel:target,transactionHash:lastHash});
+      return reply({verifiedMissions:uniqueCount,currentLevel:level,targetLevel:target,evolution:"wallet_transaction_required"});
+    }
+    if(body.action==="record_evolution") {
+      const wallet=await consumeAuth(body,"review");
+      const owner=await contractOwner();
+      if(wallet!==owner) return reply({error:"Only the NEXXORA contract owner can record evolution"},403);
+      const p=body.payload||{};
+      const tokenId=Number(p.tokenId), newLevel=Number(p.newLevel), transactionHash=String(p.transactionHash||"");
+      if(!Number.isInteger(tokenId)||tokenId<1||tokenId>333||!Number.isInteger(newLevel)||newLevel<2||newLevel>5||!/^0x[0-9a-fA-F]{64}$/.test(transactionHash)) return reply({error:"Invalid evolution receipt details"},400);
+      const receipt=await publicClient.getTransactionReceipt({hash:transactionHash as `0x${string}`});
+      if(receipt.status!=="success"||!receipt.to||getAddress(receipt.to)!==getAddress(CONTRACT)||getAddress(receipt.from)!==owner) return reply({error:"Evolution transaction receipt is not valid"},400);
+      const raw=Number(await publicClient.readContract({address:CONTRACT,abi:ABI,functionName:"tokenLevel",args:[BigInt(tokenId)]}));
+      if(raw!==newLevel) return reply({error:"On-chain NFT level does not match the submitted evolution"},409);
+      const holder=await currentOwner(tokenId);
+      const verified=await db("nexxora_mission_submissions?wallet_address=eq."+encodeURIComponent(holder)+"&token_id=eq."+tokenId+"&status=eq.verified&select=mission_id");
+      const uniqueCount=new Set((verified||[]).map((x:any)=>x.mission_id)).size;
+      const required=newLevel===2?5:newLevel===3?15:newLevel===4?30:50;
+      if(uniqueCount<required) return reply({error:"Verified mission threshold is not met"},403);
+      await db("nexxora_evolution_events",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({token_id:tokenId,wallet_address:holder,previous_level:newLevel-1,new_level:newLevel,verified_mission_count:uniqueCount,transaction_hash:transactionHash})});
+      return reply({recorded:true,tokenId,newLevel,verifiedMissions:uniqueCount,transactionHash});
     }
     if(body.action==="review") {
       const wallet=await consumeAuth(body,"review");
@@ -129,20 +135,7 @@ Deno.serve(async (req:Request)=>{
       const current=Number(await publicClient.readContract({address:CONTRACT,abi:ABI,functionName:"tokenLevel",args:[BigInt(sub.token_id)]}))+0;
       const level=current===0?1:current;
       if(target<=level) return reply({status:"verified",verifiedMissions:uniqueCount,currentLevel:level,targetLevel:target,evolution:"not_due"});
-      const privateKey=Deno.env.get("NEXXORA_SIGNER_PRIVATE_KEY");
-      if(!privateKey) return reply({status:"verified",verifiedMissions:uniqueCount,currentLevel:level,targetLevel:target,evolution:"signer_secret_required"});
-      const account=privateKeyToAccount(privateKey as `0x${string}`);
-      if(getAddress(account.address)!==owner) return reply({error:"Evolution signer is not the contract owner"},500);
-      const walletClient=createWalletClient({account,transport:http(RPC)});
-      let lastHash="";
-      for(let nextLevel=level+1;nextLevel<=target;nextLevel++){
-        const hash=await walletClient.writeContract({address:CONTRACT,abi:ABI,functionName:"setTokenLevel",args:[BigInt(sub.token_id),nextLevel]});
-        const receipt=await publicClient.waitForTransactionReceipt({hash});
-        if(receipt.status!=="success") throw new Error("Evolution transaction reverted");
-        await db("nexxora_evolution_events",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({token_id:sub.token_id,wallet_address:sub.wallet_address,previous_level:nextLevel-1,new_level:nextLevel,verified_mission_count:uniqueCount,transaction_hash:hash})});
-        lastHash=hash;
-      }
-      return reply({status:"verified",verifiedMissions:uniqueCount,previousLevel:level,newLevel:target,transactionHash:lastHash});
+      return reply({status:"verified",verifiedMissions:uniqueCount,currentLevel:level,targetLevel:target,evolution:"wallet_transaction_required"});
     }
     return reply({error:"Unknown action"},400);
   } catch(e) { return reply({error:e instanceof Error?e.message:"Unexpected error"},400); }
