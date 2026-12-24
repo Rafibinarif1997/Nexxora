@@ -26,7 +26,7 @@ All mint phases are free. Minters pay only the network gas fee.
 - Wallet limit 0 means unlimited.
 
 ### 3. Team reserve
-- Before the first mint, owner configures the dedicated team wallet and reserve quantity with `setTeamReserveSettings(wallet, allocation)`.
+- Before the first mint, the deployment script configures the team wallet as `0xe5caE2EAeDd01F392C141d381a36Ed1DbCfE1D8b` and reserves exactly **20 NFTs**.
 - Owner calls `teamReserveMint(quantity)`; each transaction is limited to 20 NFTs.
 - Reserved NFTs are minted directly to the configured team reserve wallet.
 - GTD and public mint cannot consume the remaining reserved allocation.
@@ -47,7 +47,9 @@ All three phases share the hard cap of 333. The team reserve quantity is configu
 - Explorer: `https://robinhoodchain.blockscout.com`
 
 ## Compile and deploy
-The repository includes a GitHub Actions compile workflow. It runs automatically when contract files change and can also be started manually. No private key is needed to compile.
+The repository includes a GitHub Actions workflow that compiles the contract and runs automated tests whenever contract files change. No private key is needed to compile or test.
+
+A separate `Deploy NEXXORA to Robinhood Mainnet` workflow is manual-only. Before running it, add the deployer wallet's private key as the repository Actions secret named `DEPLOYER_PRIVATE_KEY` (Settings → Secrets and variables → Actions → New repository secret). The workflow checks that the signer matches the configured deployer address and that the RPC reports chain ID `4663`; it then deploys and configures the 20-NFT reserve. Never paste the private key into chat or commit it.
 
 For deployment, use the separate deployment instructions and a dedicated deployer wallet. Never commit a private key, paste it into chat, or place it in frontend code. Mainnet deployment and minting require explicit transaction authorization and gas.
 
@@ -55,5 +57,5 @@ For deployment, use the separate deployment instructions and a dedicated deploye
 1. Decide the team reserve wallet and reserve quantity.
 2. Generate and independently verify the GTD Merkle root and proofs.
 3. Set the GTD and public wallet limits.
-4. Test all phases and metadata on testnet.
-5. Review and verify the final deployed source before opening mint.
+4. Review the successful automated test run and verify the deployed source and metadata.
+5. Keep GTD and public mint closed until the allowlist root and phase settings have been reviewed.
