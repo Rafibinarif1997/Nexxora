@@ -1,9 +1,1 @@
-const nav=document.querySelector("#nav");
-const menu=document.querySelector(".menu");
-menu?.addEventListener("click",()=>{
-  const open=nav?.classList.toggle("open")||false;
-  menu.setAttribute("aria-expanded",String(open));
-});
-nav?.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>nav.classList.remove("open")));
-const year=document.querySelector("#year");
-if(year)year.textContent=String(new Date().getFullYear());
+const nav=document.querySelector("#nav");const menu=document.querySelector(".menu");menu?.addEventListener("click",()=>{const open=nav?.classList.toggle("open")||false;menu.setAttribute("aria-expanded",String(open));});nav?.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>nav.classList.remove("open")));const year=document.querySelector("#year");if(year)year.textContent=String(new Date().getFullYear());document.querySelectorAll("[data-part-select]").forEach(select=>select.addEventListener("change",()=>{const chosen=[...document.querySelectorAll("[data-part-select]")].filter(x=>x.value!=="").length;const status=document.querySelector("#builder-status");if(status)status.textContent=chosen===6?"All six slots selected — preview assembled.":"Selected "+chosen+" of 6 parts."; }));
