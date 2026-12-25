@@ -17,7 +17,7 @@ let scanSequence=0;
 function notify(message){if(!toast)return;toast.textContent=message;toast.classList.add("show");clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove("show"),2600);}
 function render(){
   state.textContent=account?shortenAddress(account).toUpperCase():"WALLET NOT CONNECTED";
-  help.textContent=account?"Wallet connected. Scanning Robinhood Chain for your NEXXORA Genesis NFTs…":"Connect an EVM wallet to automatically discover your collection.";
+  help.textContent=account?"Wallet connected. Scanning Robinhood Chain for your Nixoora Genesis NFTs…":"Connect an EVM wallet to automatically discover your collection.";
   button.textContent=account?"COPY WALLET ADDRESS":"CONNECT WALLET";
 }
 function factionFor(id){return id<=111?"SOLARIS":id<=222?"UMBRA":"VORTEX";}
@@ -29,18 +29,18 @@ function imageFor(item,id){
 }
 function renderNFTs(items){
   if(!items.length){
-    nftList.innerHTML='<p class="nft-empty">NO NEXXORA NFT FOUND<br><small>This wallet does not currently hold a Genesis NFT on Robinhood Chain.</small></p>';
+    nftList.innerHTML='<p class="nft-empty">NO Nixoora NFT FOUND<br><small>This wallet does not currently hold a Genesis NFT on Robinhood Chain.</small></p>';
     identityTitle.textContent="NO GENESIS NFT";
-    identityCopy.textContent="No NEXXORA Genesis token was found in this wallet.";
+    identityCopy.textContent="No Nixoora Genesis token was found in this wallet.";
     return;
   }
   identityTitle.textContent=`${items.length} GENESIS NFT${items.length===1?"":"S"} FOUND`;
-  identityCopy.textContent="Your NEXXORA collection was detected on Robinhood Chain.";
-  identitySymbol.innerHTML=`<img src="${escapeHtml(imageFor(items[0],Number(items[0].id||items[0].token_id)))}" alt="Your first NEXXORA NFT">`;
+  identityCopy.textContent="Your Nixoora collection was detected on Robinhood Chain.";
+  identitySymbol.innerHTML=`<img src="${escapeHtml(imageFor(items[0],Number(items[0].id||items[0].token_id)))}" alt="Your first Nixoora NFT">`;
   nftList.innerHTML=items.map(item=>{
     const id=Number(item.id||item.token_id);
     const metadata=item.metadata||{};
-    const name=item.name||metadata.name||`NEXXORA Genesis #${padded(id)}`;
+    const name=item.name||metadata.name||`Nixoora Genesis #${padded(id)}`;
     const img=imageFor(item,id);
     const level=(metadata.attributes||[]).find(a=>/level/i.test(a.trait_type||""))?.value||"Genesis";
     return `<article class="owned-nft"><a href="https://robinhoodchain.blockscout.com/token/${CONFIG.nft.contractAddress}/instance/${id}" target="_blank" rel="noopener"><img src="${escapeHtml(img)}" alt="${escapeHtml(name)}" loading="lazy"></a><div><b>#${padded(id)} · ${escapeHtml(name)}</b><span>${factionFor(id)} · ${escapeHtml(level)}</span><a class="nft-explorer-link" href="https://robinhoodchain.blockscout.com/token/${CONFIG.nft.contractAddress}/instance/${id}" target="_blank" rel="noopener">VIEW ON EXPLORER ↗</a></div></article>`;
@@ -48,7 +48,7 @@ function renderNFTs(items){
 }
 async function discoverNFTs(wallet,sequence){
   scanStatus.textContent="SCANNING ROBINHOOD CHAIN…";
-  nftList.innerHTML='<p class="nft-empty">Searching your wallet for NEXXORA Genesis NFTs…</p>';
+  nftList.innerHTML='<p class="nft-empty">Searching your wallet for Nixoora Genesis NFTs…</p>';
   const base=`https://robinhoodchain.blockscout.com/api/v2/tokens/${CONFIG.nft.contractAddress}/instances`;
   let url=`${base}?holder_address_hash=${encodeURIComponent(wallet)}&items_count=100`;
   const found=[];
@@ -81,7 +81,7 @@ async function setAccount(next){
   if(account){await discoverNFTs(account,scanSequence);}
   else{
     scanStatus.textContent="WAITING FOR WALLET";
-    nftList.innerHTML='<p class="nft-empty">Connect your wallet to automatically find NEXXORA Genesis NFTs.</p>';
+    nftList.innerHTML='<p class="nft-empty">Connect your wallet to automatically find Nixoora Genesis NFTs.</p>';
     identityTitle.textContent="IDENTITY LOCKED";
     identityCopy.textContent="Your Genesis NFT ownership will appear here after on-chain verification.";
     identitySymbol.innerHTML='<img src="../../assets/nfts/001.svg" alt="Genesis identity artwork preview">';

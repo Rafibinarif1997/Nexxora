@@ -1,4 +1,4 @@
-# NEXORA
+# Nixoora
 
 333 Genesis Collectibles · Robinhood Chain
 

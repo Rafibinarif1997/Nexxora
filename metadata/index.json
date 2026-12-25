@@ -1,13 +1,13 @@
 {
-  "name": "NEXORA Genesis",
+  "name": "Nixoora Genesis",
   "description": "333 original generated concept collectibles across SOLARIS, UMBRA and VORTEX. Concept metadata only; not proof of minting or ownership.",
-  "symbol": "NEXORA",
+  "symbol": "Nixoora",
   "supply": 333,
   "items": [
     {
       "tokenId": 1,
       "name": "Rogue Aurex Origin",
-      "description": "Rogue Aurex Origin is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rogue Aurex Origin is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/001.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -45,7 +45,7 @@
     {
       "tokenId": 2,
       "name": "Warden Flare Apex",
-      "description": "Warden Flare Apex is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Warden Flare Apex is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/002.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -83,7 +83,7 @@
     {
       "tokenId": 3,
       "name": "Rift Sol Prime",
-      "description": "Rift Sol Prime is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rift Sol Prime is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/003.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -121,7 +121,7 @@
     {
       "tokenId": 4,
       "name": "Whisper Zenith Zero",
-      "description": "Whisper Zenith Zero is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Whisper Zenith Zero is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/004.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -159,7 +159,7 @@
     {
       "tokenId": 5,
       "name": "Drifter Radiant Ascendant",
-      "description": "Drifter Radiant Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Drifter Radiant Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/005.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -197,7 +197,7 @@
     {
       "tokenId": 6,
       "name": "Vanguard Pyra Unbound",
-      "description": "Vanguard Pyra Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Pyra Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/006.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -235,7 +235,7 @@
     {
       "tokenId": 7,
       "name": "Striker Ember Eternal",
-      "description": "Striker Ember Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Striker Ember Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/007.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -273,7 +273,7 @@
     {
       "tokenId": 8,
       "name": "Monarch Dawn Awakened",
-      "description": "Monarch Dawn Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Monarch Dawn Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/008.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -311,7 +311,7 @@
     {
       "tokenId": 9,
       "name": "Outrider Crown Reforged",
-      "description": "Outrider Crown Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Outrider Crown Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/009.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -349,7 +349,7 @@
     {
       "tokenId": 10,
       "name": "Revenant Helios Exile",
-      "description": "Revenant Helios Exile is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Revenant Helios Exile is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/010.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -387,7 +387,7 @@
     {
       "tokenId": 11,
       "name": "Specter Astra Sovereign",
-      "description": "Specter Astra Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Specter Astra Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/011.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -425,7 +425,7 @@
     {
       "tokenId": 12,
       "name": "Oracle Aurex Unknown",
-      "description": "Oracle Aurex Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Oracle Aurex Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/012.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -463,7 +463,7 @@
     {
       "tokenId": 13,
       "name": "Aegis Flare Lastlight",
-      "description": "Aegis Flare Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Aegis Flare Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/013.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -501,7 +501,7 @@
     {
       "tokenId": 14,
       "name": "Paragon Sol Protocol",
-      "description": "Paragon Sol Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Paragon Sol Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/014.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -539,7 +539,7 @@
     {
       "tokenId": 15,
       "name": "Seeker Zenith Mirage",
-      "description": "Seeker Zenith Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Seeker Zenith Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/015.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -577,7 +577,7 @@
     {
       "tokenId": 16,
       "name": "Nomad Radiant Overdrive",
-      "description": "Nomad Radiant Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Nomad Radiant Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/016.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -615,7 +615,7 @@
     {
       "tokenId": 17,
       "name": "Sentinel Pyra Origin",
-      "description": "Sentinel Pyra Origin is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Pyra Origin is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/017.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -653,7 +653,7 @@
     {
       "tokenId": 18,
       "name": "Cipher Ember Apex",
-      "description": "Cipher Ember Apex is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Cipher Ember Apex is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/018.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -691,7 +691,7 @@
     {
       "tokenId": 19,
       "name": "Echo Dawn Prime",
-      "description": "Echo Dawn Prime is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Echo Dawn Prime is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/019.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -729,7 +729,7 @@
     {
       "tokenId": 20,
       "name": "Titan Crown Zero",
-      "description": "Titan Crown Zero is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Titan Crown Zero is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/020.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -767,7 +767,7 @@
     {
       "tokenId": 21,
       "name": "Arclight Helios Ascendant",
-      "description": "Arclight Helios Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Arclight Helios Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/021.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -805,7 +805,7 @@
     {
       "tokenId": 22,
       "name": "Rogue Astra Unbound",
-      "description": "Rogue Astra Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rogue Astra Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/022.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -843,7 +843,7 @@
     {
       "tokenId": 23,
       "name": "Warden Aurex Eternal",
-      "description": "Warden Aurex Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Warden Aurex Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/023.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -881,7 +881,7 @@
     {
       "tokenId": 24,
       "name": "Rift Flare Awakened",
-      "description": "Rift Flare Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rift Flare Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/024.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -919,7 +919,7 @@
     {
       "tokenId": 25,
       "name": "Whisper Sol Reforged",
-      "description": "Whisper Sol Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Whisper Sol Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/025.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -957,7 +957,7 @@
     {
       "tokenId": 26,
       "name": "Drifter Zenith Exile",
-      "description": "Drifter Zenith Exile is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Drifter Zenith Exile is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/026.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -995,7 +995,7 @@
     {
       "tokenId": 27,
       "name": "Vanguard Radiant Sovereign",
-      "description": "Vanguard Radiant Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Radiant Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/027.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -1033,7 +1033,7 @@
     {
       "tokenId": 28,
       "name": "Striker Pyra Unknown",
-      "description": "Striker Pyra Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Striker Pyra Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/028.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -1071,7 +1071,7 @@
     {
       "tokenId": 29,
       "name": "Monarch Ember Lastlight",
-      "description": "Monarch Ember Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Monarch Ember Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/029.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -1109,7 +1109,7 @@
     {
       "tokenId": 30,
       "name": "Outrider Dawn Protocol",
-      "description": "Outrider Dawn Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Outrider Dawn Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/030.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1147,7 +1147,7 @@
     {
       "tokenId": 31,
       "name": "Revenant Crown Mirage",
-      "description": "Revenant Crown Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Revenant Crown Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/031.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1185,7 +1185,7 @@
     {
       "tokenId": 32,
       "name": "Specter Helios Overdrive",
-      "description": "Specter Helios Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Specter Helios Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/032.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1223,7 +1223,7 @@
     {
       "tokenId": 33,
       "name": "Oracle Astra Origin",
-      "description": "Oracle Astra Origin is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Oracle Astra Origin is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/033.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -1261,7 +1261,7 @@
     {
       "tokenId": 34,
       "name": "Aegis Aurex Apex",
-      "description": "Aegis Aurex Apex is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Aegis Aurex Apex is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/034.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -1299,7 +1299,7 @@
     {
       "tokenId": 35,
       "name": "Paragon Flare Prime",
-      "description": "Paragon Flare Prime is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Paragon Flare Prime is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/035.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -1337,7 +1337,7 @@
     {
       "tokenId": 36,
       "name": "Seeker Sol Zero",
-      "description": "Seeker Sol Zero is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Seeker Sol Zero is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/036.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -1375,7 +1375,7 @@
     {
       "tokenId": 37,
       "name": "Nomad Zenith Ascendant",
-      "description": "Nomad Zenith Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Nomad Zenith Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/037.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -1413,7 +1413,7 @@
     {
       "tokenId": 38,
       "name": "Sentinel Radiant Unbound",
-      "description": "Sentinel Radiant Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Radiant Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/038.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -1451,7 +1451,7 @@
     {
       "tokenId": 39,
       "name": "Cipher Pyra Eternal",
-      "description": "Cipher Pyra Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Cipher Pyra Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/039.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -1489,7 +1489,7 @@
     {
       "tokenId": 40,
       "name": "Echo Ember Awakened",
-      "description": "Echo Ember Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Echo Ember Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/040.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1527,7 +1527,7 @@
     {
       "tokenId": 41,
       "name": "Titan Dawn Reforged",
-      "description": "Titan Dawn Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Titan Dawn Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/041.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1565,7 +1565,7 @@
     {
       "tokenId": 42,
       "name": "Arclight Crown Exile",
-      "description": "Arclight Crown Exile is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Arclight Crown Exile is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/042.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1603,7 +1603,7 @@
     {
       "tokenId": 43,
       "name": "Rogue Helios Sovereign",
-      "description": "Rogue Helios Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rogue Helios Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/043.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -1641,7 +1641,7 @@
     {
       "tokenId": 44,
       "name": "Warden Astra Unknown",
-      "description": "Warden Astra Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Warden Astra Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/044.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -1679,7 +1679,7 @@
     {
       "tokenId": 45,
       "name": "Rift Aurex Lastlight",
-      "description": "Rift Aurex Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rift Aurex Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/045.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -1717,7 +1717,7 @@
     {
       "tokenId": 46,
       "name": "Whisper Flare Protocol",
-      "description": "Whisper Flare Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Whisper Flare Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/046.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -1755,7 +1755,7 @@
     {
       "tokenId": 47,
       "name": "Drifter Sol Mirage",
-      "description": "Drifter Sol Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Drifter Sol Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/047.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -1793,7 +1793,7 @@
     {
       "tokenId": 48,
       "name": "Vanguard Zenith Overdrive",
-      "description": "Vanguard Zenith Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Zenith Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/048.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -1831,7 +1831,7 @@
     {
       "tokenId": 49,
       "name": "Striker Radiant Origin",
-      "description": "Striker Radiant Origin is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Striker Radiant Origin is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/049.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -1869,7 +1869,7 @@
     {
       "tokenId": 50,
       "name": "Monarch Pyra Apex",
-      "description": "Monarch Pyra Apex is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Monarch Pyra Apex is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/050.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1907,7 +1907,7 @@
     {
       "tokenId": 51,
       "name": "Outrider Ember Prime",
-      "description": "Outrider Ember Prime is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Outrider Ember Prime is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/051.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1945,7 +1945,7 @@
     {
       "tokenId": 52,
       "name": "Revenant Dawn Zero",
-      "description": "Revenant Dawn Zero is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Revenant Dawn Zero is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/052.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -1983,7 +1983,7 @@
     {
       "tokenId": 53,
       "name": "Specter Crown Ascendant",
-      "description": "Specter Crown Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Specter Crown Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/053.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -2021,7 +2021,7 @@
     {
       "tokenId": 54,
       "name": "Oracle Helios Unbound",
-      "description": "Oracle Helios Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Oracle Helios Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/054.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -2059,7 +2059,7 @@
     {
       "tokenId": 55,
       "name": "Aegis Astra Eternal",
-      "description": "Aegis Astra Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Aegis Astra Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/055.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -2097,7 +2097,7 @@
     {
       "tokenId": 56,
       "name": "Paragon Aurex Awakened",
-      "description": "Paragon Aurex Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Paragon Aurex Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/056.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -2135,7 +2135,7 @@
     {
       "tokenId": 57,
       "name": "Seeker Flare Reforged",
-      "description": "Seeker Flare Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Seeker Flare Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/057.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -2173,7 +2173,7 @@
     {
       "tokenId": 58,
       "name": "Nomad Sol Exile",
-      "description": "Nomad Sol Exile is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Nomad Sol Exile is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/058.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -2211,7 +2211,7 @@
     {
       "tokenId": 59,
       "name": "Sentinel Zenith Sovereign",
-      "description": "Sentinel Zenith Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Zenith Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/059.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -2249,7 +2249,7 @@
     {
       "tokenId": 60,
       "name": "Cipher Radiant Unknown",
-      "description": "Cipher Radiant Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Cipher Radiant Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/060.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -2287,7 +2287,7 @@
     {
       "tokenId": 61,
       "name": "Echo Pyra Lastlight",
-      "description": "Echo Pyra Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Echo Pyra Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/061.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -2325,7 +2325,7 @@
     {
       "tokenId": 62,
       "name": "Titan Ember Protocol",
-      "description": "Titan Ember Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Titan Ember Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/062.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -2363,7 +2363,7 @@
     {
       "tokenId": 63,
       "name": "Arclight Dawn Mirage",
-      "description": "Arclight Dawn Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Arclight Dawn Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/063.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -2401,7 +2401,7 @@
     {
       "tokenId": 64,
       "name": "Rogue Crown Overdrive",
-      "description": "Rogue Crown Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rogue Crown Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/064.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -2439,7 +2439,7 @@
     {
       "tokenId": 65,
       "name": "Warden Helios Origin",
-      "description": "Warden Helios Origin is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Warden Helios Origin is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/065.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -2477,7 +2477,7 @@
     {
       "tokenId": 66,
       "name": "Rift Astra Apex",
-      "description": "Rift Astra Apex is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rift Astra Apex is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/066.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -2515,7 +2515,7 @@
     {
       "tokenId": 67,
       "name": "Whisper Aurex Prime",
-      "description": "Whisper Aurex Prime is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Whisper Aurex Prime is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/067.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -2553,7 +2553,7 @@
     {
       "tokenId": 68,
       "name": "Drifter Flare Zero",
-      "description": "Drifter Flare Zero is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Drifter Flare Zero is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/068.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -2591,7 +2591,7 @@
     {
       "tokenId": 69,
       "name": "Vanguard Sol Ascendant",
-      "description": "Vanguard Sol Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Sol Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/069.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -2629,7 +2629,7 @@
     {
       "tokenId": 70,
       "name": "Striker Zenith Unbound",
-      "description": "Striker Zenith Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Striker Zenith Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/070.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -2667,7 +2667,7 @@
     {
       "tokenId": 71,
       "name": "Monarch Radiant Eternal",
-      "description": "Monarch Radiant Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Monarch Radiant Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/071.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -2705,7 +2705,7 @@
     {
       "tokenId": 72,
       "name": "Outrider Pyra Awakened",
-      "description": "Outrider Pyra Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Outrider Pyra Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/072.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -2743,7 +2743,7 @@
     {
       "tokenId": 73,
       "name": "Revenant Ember Reforged",
-      "description": "Revenant Ember Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Revenant Ember Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/073.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -2781,7 +2781,7 @@
     {
       "tokenId": 74,
       "name": "Specter Dawn Exile",
-      "description": "Specter Dawn Exile is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Specter Dawn Exile is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/074.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -2819,7 +2819,7 @@
     {
       "tokenId": 75,
       "name": "Oracle Crown Sovereign",
-      "description": "Oracle Crown Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Oracle Crown Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/075.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -2857,7 +2857,7 @@
     {
       "tokenId": 76,
       "name": "Aegis Helios Unknown",
-      "description": "Aegis Helios Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Aegis Helios Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/076.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -2895,7 +2895,7 @@
     {
       "tokenId": 77,
       "name": "Paragon Astra Lastlight",
-      "description": "Paragon Astra Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Paragon Astra Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/077.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -2933,7 +2933,7 @@
     {
       "tokenId": 78,
       "name": "Seeker Aurex Protocol",
-      "description": "Seeker Aurex Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Seeker Aurex Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/078.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -2971,7 +2971,7 @@
     {
       "tokenId": 79,
       "name": "Nomad Flare Mirage",
-      "description": "Nomad Flare Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Nomad Flare Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/079.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -3009,7 +3009,7 @@
     {
       "tokenId": 80,
       "name": "Sentinel Sol Overdrive",
-      "description": "Sentinel Sol Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Sol Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/080.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3047,7 +3047,7 @@
     {
       "tokenId": 81,
       "name": "Cipher Zenith Origin",
-      "description": "Cipher Zenith Origin is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Cipher Zenith Origin is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/081.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3085,7 +3085,7 @@
     {
       "tokenId": 82,
       "name": "Echo Radiant Apex",
-      "description": "Echo Radiant Apex is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Echo Radiant Apex is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/082.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3123,7 +3123,7 @@
     {
       "tokenId": 83,
       "name": "Titan Pyra Prime",
-      "description": "Titan Pyra Prime is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Titan Pyra Prime is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/083.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -3161,7 +3161,7 @@
     {
       "tokenId": 84,
       "name": "Arclight Ember Zero",
-      "description": "Arclight Ember Zero is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Arclight Ember Zero is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/084.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -3199,7 +3199,7 @@
     {
       "tokenId": 85,
       "name": "Rogue Dawn Ascendant",
-      "description": "Rogue Dawn Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rogue Dawn Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/085.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -3237,7 +3237,7 @@
     {
       "tokenId": 86,
       "name": "Warden Crown Unbound",
-      "description": "Warden Crown Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Warden Crown Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/086.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -3275,7 +3275,7 @@
     {
       "tokenId": 87,
       "name": "Rift Helios Eternal",
-      "description": "Rift Helios Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rift Helios Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/087.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -3313,7 +3313,7 @@
     {
       "tokenId": 88,
       "name": "Whisper Astra Awakened",
-      "description": "Whisper Astra Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Whisper Astra Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/088.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -3351,7 +3351,7 @@
     {
       "tokenId": 89,
       "name": "Drifter Aurex Reforged",
-      "description": "Drifter Aurex Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Drifter Aurex Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/089.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -3389,7 +3389,7 @@
     {
       "tokenId": 90,
       "name": "Vanguard Flare Exile",
-      "description": "Vanguard Flare Exile is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Flare Exile is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/090.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3427,7 +3427,7 @@
     {
       "tokenId": 91,
       "name": "Striker Sol Sovereign",
-      "description": "Striker Sol Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Striker Sol Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/091.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3465,7 +3465,7 @@
     {
       "tokenId": 92,
       "name": "Monarch Zenith Unknown",
-      "description": "Monarch Zenith Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Monarch Zenith Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/092.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3503,7 +3503,7 @@
     {
       "tokenId": 93,
       "name": "Outrider Radiant Lastlight",
-      "description": "Outrider Radiant Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Outrider Radiant Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/093.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -3541,7 +3541,7 @@
     {
       "tokenId": 94,
       "name": "Revenant Pyra Protocol",
-      "description": "Revenant Pyra Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Revenant Pyra Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/094.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -3579,7 +3579,7 @@
     {
       "tokenId": 95,
       "name": "Specter Ember Mirage",
-      "description": "Specter Ember Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Specter Ember Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/095.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -3617,7 +3617,7 @@
     {
       "tokenId": 96,
       "name": "Oracle Dawn Overdrive",
-      "description": "Oracle Dawn Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Oracle Dawn Overdrive is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/096.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -3655,7 +3655,7 @@
     {
       "tokenId": 97,
       "name": "Aegis Crown Origin",
-      "description": "Aegis Crown Origin is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Aegis Crown Origin is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/097.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -3693,7 +3693,7 @@
     {
       "tokenId": 98,
       "name": "Paragon Helios Apex",
-      "description": "Paragon Helios Apex is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Paragon Helios Apex is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/098.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -3731,7 +3731,7 @@
     {
       "tokenId": 99,
       "name": "Seeker Astra Prime",
-      "description": "Seeker Astra Prime is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Seeker Astra Prime is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/099.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -3769,7 +3769,7 @@
     {
       "tokenId": 100,
       "name": "Nomad Aurex Zero",
-      "description": "Nomad Aurex Zero is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Nomad Aurex Zero is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/100.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3807,7 +3807,7 @@
     {
       "tokenId": 101,
       "name": "Sentinel Flare Ascendant",
-      "description": "Sentinel Flare Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Flare Ascendant is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/101.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3845,7 +3845,7 @@
     {
       "tokenId": 102,
       "name": "Cipher Sol Unbound",
-      "description": "Cipher Sol Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Cipher Sol Unbound is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/102.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -3883,7 +3883,7 @@
     {
       "tokenId": 103,
       "name": "Echo Zenith Eternal",
-      "description": "Echo Zenith Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Echo Zenith Eternal is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/103.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -3921,7 +3921,7 @@
     {
       "tokenId": 104,
       "name": "Titan Radiant Awakened",
-      "description": "Titan Radiant Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Titan Radiant Awakened is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/104.svg",
       "faction": "SOLARIS",
       "rarity": "Uncommon",
@@ -3959,7 +3959,7 @@
     {
       "tokenId": 105,
       "name": "Arclight Pyra Reforged",
-      "description": "Arclight Pyra Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Arclight Pyra Reforged is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/105.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -3997,7 +3997,7 @@
     {
       "tokenId": 106,
       "name": "Rogue Ember Exile",
-      "description": "Rogue Ember Exile is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rogue Ember Exile is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/106.svg",
       "faction": "SOLARIS",
       "rarity": "Rare",
@@ -4035,7 +4035,7 @@
     {
       "tokenId": 107,
       "name": "Warden Dawn Sovereign",
-      "description": "Warden Dawn Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Warden Dawn Sovereign is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/107.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -4073,7 +4073,7 @@
     {
       "tokenId": 108,
       "name": "Rift Crown Unknown",
-      "description": "Rift Crown Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Rift Crown Unknown is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/108.svg",
       "faction": "SOLARIS",
       "rarity": "Epic",
@@ -4111,7 +4111,7 @@
     {
       "tokenId": 109,
       "name": "Whisper Helios Lastlight",
-      "description": "Whisper Helios Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Whisper Helios Lastlight is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/109.svg",
       "faction": "SOLARIS",
       "rarity": "Legendary",
@@ -4149,7 +4149,7 @@
     {
       "tokenId": 110,
       "name": "Drifter Astra Protocol",
-      "description": "Drifter Astra Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Drifter Astra Protocol is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/110.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -4187,7 +4187,7 @@
     {
       "tokenId": 111,
       "name": "Vanguard Aurex Mirage",
-      "description": "Vanguard Aurex Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Aurex Mirage is a Genesis identity aligned with SOLARIS, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/111.svg",
       "faction": "SOLARIS",
       "rarity": "Common",
@@ -4225,7 +4225,7 @@
     {
       "tokenId": 112,
       "name": "Striker Phantom Overdrive",
-      "description": "Striker Phantom Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Striker Phantom Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/112.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -4263,7 +4263,7 @@
     {
       "tokenId": 113,
       "name": "Monarch Obsidian Origin",
-      "description": "Monarch Obsidian Origin is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Monarch Obsidian Origin is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/113.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -4301,7 +4301,7 @@
     {
       "tokenId": 114,
       "name": "Outrider Morrow Apex",
-      "description": "Outrider Morrow Apex is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Outrider Morrow Apex is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/114.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -4339,7 +4339,7 @@
     {
       "tokenId": 115,
       "name": "Revenant Wraith Prime",
-      "description": "Revenant Wraith Prime is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Revenant Wraith Prime is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/115.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -4377,7 +4377,7 @@
     {
       "tokenId": 116,
       "name": "Specter Shade Zero",
-      "description": "Specter Shade Zero is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Specter Shade Zero is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/116.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -4415,7 +4415,7 @@
     {
       "tokenId": 117,
       "name": "Oracle Eclipse Ascendant",
-      "description": "Oracle Eclipse Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Oracle Eclipse Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/117.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -4453,7 +4453,7 @@
     {
       "tokenId": 118,
       "name": "Aegis Noctis Unbound",
-      "description": "Aegis Noctis Unbound is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Aegis Noctis Unbound is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/118.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -4491,7 +4491,7 @@
     {
       "tokenId": 119,
       "name": "Paragon Raven Eternal",
-      "description": "Paragon Raven Eternal is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Paragon Raven Eternal is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/119.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -4529,7 +4529,7 @@
     {
       "tokenId": 120,
       "name": "Seeker Nyx Awakened",
-      "description": "Seeker Nyx Awakened is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Seeker Nyx Awakened is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/120.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -4567,7 +4567,7 @@
     {
       "tokenId": 121,
       "name": "Nomad Dusk Reforged",
-      "description": "Nomad Dusk Reforged is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Nomad Dusk Reforged is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/121.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -4605,7 +4605,7 @@
     {
       "tokenId": 122,
       "name": "Sentinel Veil Exile",
-      "description": "Sentinel Veil Exile is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Veil Exile is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/122.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -4643,7 +4643,7 @@
     {
       "tokenId": 123,
       "name": "Cipher Phantom Sovereign",
-      "description": "Cipher Phantom Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Cipher Phantom Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/123.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -4681,7 +4681,7 @@
     {
       "tokenId": 124,
       "name": "Echo Obsidian Unknown",
-      "description": "Echo Obsidian Unknown is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Echo Obsidian Unknown is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/124.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -4719,7 +4719,7 @@
     {
       "tokenId": 125,
       "name": "Titan Morrow Lastlight",
-      "description": "Titan Morrow Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Titan Morrow Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/125.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -4757,7 +4757,7 @@
     {
       "tokenId": 126,
       "name": "Arclight Wraith Protocol",
-      "description": "Arclight Wraith Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Arclight Wraith Protocol is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/126.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -4795,7 +4795,7 @@
     {
       "tokenId": 127,
       "name": "Rogue Shade Mirage",
-      "description": "Rogue Shade Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rogue Shade Mirage is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/127.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -4833,7 +4833,7 @@
     {
       "tokenId": 128,
       "name": "Warden Eclipse Overdrive",
-      "description": "Warden Eclipse Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Warden Eclipse Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/128.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -4871,7 +4871,7 @@
     {
       "tokenId": 129,
       "name": "Rift Noctis Origin",
-      "description": "Rift Noctis Origin is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rift Noctis Origin is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/129.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -4909,7 +4909,7 @@
     {
       "tokenId": 130,
       "name": "Whisper Raven Apex",
-      "description": "Whisper Raven Apex is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Whisper Raven Apex is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/130.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -4947,7 +4947,7 @@
     {
       "tokenId": 131,
       "name": "Drifter Nyx Prime",
-      "description": "Drifter Nyx Prime is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Drifter Nyx Prime is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/131.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -4985,7 +4985,7 @@
     {
       "tokenId": 132,
       "name": "Vanguard Dusk Zero",
-      "description": "Vanguard Dusk Zero is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Dusk Zero is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/132.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -5023,7 +5023,7 @@
     {
       "tokenId": 133,
       "name": "Striker Veil Ascendant",
-      "description": "Striker Veil Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Striker Veil Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/133.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -5061,7 +5061,7 @@
     {
       "tokenId": 134,
       "name": "Monarch Phantom Unbound",
-      "description": "Monarch Phantom Unbound is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Monarch Phantom Unbound is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/134.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -5099,7 +5099,7 @@
     {
       "tokenId": 135,
       "name": "Outrider Obsidian Eternal",
-      "description": "Outrider Obsidian Eternal is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Outrider Obsidian Eternal is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/135.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -5137,7 +5137,7 @@
     {
       "tokenId": 136,
       "name": "Revenant Morrow Awakened",
-      "description": "Revenant Morrow Awakened is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Revenant Morrow Awakened is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/136.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -5175,7 +5175,7 @@
     {
       "tokenId": 137,
       "name": "Specter Wraith Reforged",
-      "description": "Specter Wraith Reforged is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Specter Wraith Reforged is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/137.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -5213,7 +5213,7 @@
     {
       "tokenId": 138,
       "name": "Oracle Shade Exile",
-      "description": "Oracle Shade Exile is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Oracle Shade Exile is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/138.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -5251,7 +5251,7 @@
     {
       "tokenId": 139,
       "name": "Aegis Eclipse Sovereign",
-      "description": "Aegis Eclipse Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Aegis Eclipse Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/139.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -5289,7 +5289,7 @@
     {
       "tokenId": 140,
       "name": "Paragon Noctis Unknown",
-      "description": "Paragon Noctis Unknown is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Paragon Noctis Unknown is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/140.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -5327,7 +5327,7 @@
     {
       "tokenId": 141,
       "name": "Seeker Raven Lastlight",
-      "description": "Seeker Raven Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Seeker Raven Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/141.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -5365,7 +5365,7 @@
     {
       "tokenId": 142,
       "name": "Nomad Nyx Protocol",
-      "description": "Nomad Nyx Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Nomad Nyx Protocol is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/142.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -5403,7 +5403,7 @@
     {
       "tokenId": 143,
       "name": "Sentinel Dusk Mirage",
-      "description": "Sentinel Dusk Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Dusk Mirage is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/143.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -5441,7 +5441,7 @@
     {
       "tokenId": 144,
       "name": "Cipher Veil Overdrive",
-      "description": "Cipher Veil Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Cipher Veil Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/144.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -5479,7 +5479,7 @@
     {
       "tokenId": 145,
       "name": "Echo Phantom Origin",
-      "description": "Echo Phantom Origin is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Echo Phantom Origin is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/145.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -5517,7 +5517,7 @@
     {
       "tokenId": 146,
       "name": "Titan Obsidian Apex",
-      "description": "Titan Obsidian Apex is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Titan Obsidian Apex is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/146.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -5555,7 +5555,7 @@
     {
       "tokenId": 147,
       "name": "Arclight Morrow Prime",
-      "description": "Arclight Morrow Prime is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Arclight Morrow Prime is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/147.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -5593,7 +5593,7 @@
     {
       "tokenId": 148,
       "name": "Rogue Wraith Zero",
-      "description": "Rogue Wraith Zero is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rogue Wraith Zero is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/148.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -5631,7 +5631,7 @@
     {
       "tokenId": 149,
       "name": "Warden Shade Ascendant",
-      "description": "Warden Shade Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Warden Shade Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/149.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -5669,7 +5669,7 @@
     {
       "tokenId": 150,
       "name": "Rift Eclipse Unbound",
-      "description": "Rift Eclipse Unbound is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rift Eclipse Unbound is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/150.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -5707,7 +5707,7 @@
     {
       "tokenId": 151,
       "name": "Whisper Noctis Eternal",
-      "description": "Whisper Noctis Eternal is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Whisper Noctis Eternal is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/151.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -5745,7 +5745,7 @@
     {
       "tokenId": 152,
       "name": "Drifter Raven Awakened",
-      "description": "Drifter Raven Awakened is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Drifter Raven Awakened is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/152.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -5783,7 +5783,7 @@
     {
       "tokenId": 153,
       "name": "Vanguard Nyx Reforged",
-      "description": "Vanguard Nyx Reforged is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Nyx Reforged is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/153.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -5821,7 +5821,7 @@
     {
       "tokenId": 154,
       "name": "Striker Dusk Exile",
-      "description": "Striker Dusk Exile is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Striker Dusk Exile is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/154.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -5859,7 +5859,7 @@
     {
       "tokenId": 155,
       "name": "Monarch Veil Sovereign",
-      "description": "Monarch Veil Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Monarch Veil Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/155.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -5897,7 +5897,7 @@
     {
       "tokenId": 156,
       "name": "Outrider Phantom Unknown",
-      "description": "Outrider Phantom Unknown is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Outrider Phantom Unknown is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/156.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -5935,7 +5935,7 @@
     {
       "tokenId": 157,
       "name": "Revenant Obsidian Lastlight",
-      "description": "Revenant Obsidian Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Revenant Obsidian Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/157.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -5973,7 +5973,7 @@
     {
       "tokenId": 158,
       "name": "Specter Morrow Protocol",
-      "description": "Specter Morrow Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Specter Morrow Protocol is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/158.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -6011,7 +6011,7 @@
     {
       "tokenId": 159,
       "name": "Oracle Wraith Mirage",
-      "description": "Oracle Wraith Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Oracle Wraith Mirage is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/159.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -6049,7 +6049,7 @@
     {
       "tokenId": 160,
       "name": "Aegis Shade Overdrive",
-      "description": "Aegis Shade Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Aegis Shade Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/160.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6087,7 +6087,7 @@
     {
       "tokenId": 161,
       "name": "Paragon Eclipse Origin",
-      "description": "Paragon Eclipse Origin is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Paragon Eclipse Origin is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/161.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6125,7 +6125,7 @@
     {
       "tokenId": 162,
       "name": "Seeker Noctis Apex",
-      "description": "Seeker Noctis Apex is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Seeker Noctis Apex is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/162.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6163,7 +6163,7 @@
     {
       "tokenId": 163,
       "name": "Nomad Raven Prime",
-      "description": "Nomad Raven Prime is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Nomad Raven Prime is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/163.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -6201,7 +6201,7 @@
     {
       "tokenId": 164,
       "name": "Sentinel Nyx Zero",
-      "description": "Sentinel Nyx Zero is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Nyx Zero is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/164.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -6239,7 +6239,7 @@
     {
       "tokenId": 165,
       "name": "Cipher Dusk Ascendant",
-      "description": "Cipher Dusk Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Cipher Dusk Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/165.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -6277,7 +6277,7 @@
     {
       "tokenId": 166,
       "name": "Echo Veil Unbound",
-      "description": "Echo Veil Unbound is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Echo Veil Unbound is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/166.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -6315,7 +6315,7 @@
     {
       "tokenId": 167,
       "name": "Titan Phantom Eternal",
-      "description": "Titan Phantom Eternal is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Titan Phantom Eternal is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/167.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -6353,7 +6353,7 @@
     {
       "tokenId": 168,
       "name": "Arclight Obsidian Awakened",
-      "description": "Arclight Obsidian Awakened is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Arclight Obsidian Awakened is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/168.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -6391,7 +6391,7 @@
     {
       "tokenId": 169,
       "name": "Rogue Morrow Reforged",
-      "description": "Rogue Morrow Reforged is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rogue Morrow Reforged is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/169.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -6429,7 +6429,7 @@
     {
       "tokenId": 170,
       "name": "Warden Wraith Exile",
-      "description": "Warden Wraith Exile is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Warden Wraith Exile is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/170.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6467,7 +6467,7 @@
     {
       "tokenId": 171,
       "name": "Rift Shade Sovereign",
-      "description": "Rift Shade Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rift Shade Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/171.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6505,7 +6505,7 @@
     {
       "tokenId": 172,
       "name": "Whisper Eclipse Unknown",
-      "description": "Whisper Eclipse Unknown is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Whisper Eclipse Unknown is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/172.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6543,7 +6543,7 @@
     {
       "tokenId": 173,
       "name": "Drifter Noctis Lastlight",
-      "description": "Drifter Noctis Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Drifter Noctis Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/173.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -6581,7 +6581,7 @@
     {
       "tokenId": 174,
       "name": "Vanguard Raven Protocol",
-      "description": "Vanguard Raven Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Raven Protocol is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/174.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -6619,7 +6619,7 @@
     {
       "tokenId": 175,
       "name": "Striker Nyx Mirage",
-      "description": "Striker Nyx Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Striker Nyx Mirage is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/175.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -6657,7 +6657,7 @@
     {
       "tokenId": 176,
       "name": "Monarch Dusk Overdrive",
-      "description": "Monarch Dusk Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Monarch Dusk Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/176.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -6695,7 +6695,7 @@
     {
       "tokenId": 177,
       "name": "Outrider Veil Origin",
-      "description": "Outrider Veil Origin is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Outrider Veil Origin is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/177.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -6733,7 +6733,7 @@
     {
       "tokenId": 178,
       "name": "Revenant Phantom Apex",
-      "description": "Revenant Phantom Apex is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Revenant Phantom Apex is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/178.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -6771,7 +6771,7 @@
     {
       "tokenId": 179,
       "name": "Specter Obsidian Prime",
-      "description": "Specter Obsidian Prime is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Specter Obsidian Prime is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/179.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -6809,7 +6809,7 @@
     {
       "tokenId": 180,
       "name": "Oracle Morrow Zero",
-      "description": "Oracle Morrow Zero is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Oracle Morrow Zero is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/180.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6847,7 +6847,7 @@
     {
       "tokenId": 181,
       "name": "Aegis Wraith Ascendant",
-      "description": "Aegis Wraith Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Aegis Wraith Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/181.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6885,7 +6885,7 @@
     {
       "tokenId": 182,
       "name": "Paragon Shade Unbound",
-      "description": "Paragon Shade Unbound is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Paragon Shade Unbound is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/182.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -6923,7 +6923,7 @@
     {
       "tokenId": 183,
       "name": "Seeker Eclipse Eternal",
-      "description": "Seeker Eclipse Eternal is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Seeker Eclipse Eternal is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/183.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -6961,7 +6961,7 @@
     {
       "tokenId": 184,
       "name": "Nomad Noctis Awakened",
-      "description": "Nomad Noctis Awakened is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Nomad Noctis Awakened is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/184.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -6999,7 +6999,7 @@
     {
       "tokenId": 185,
       "name": "Sentinel Raven Reforged",
-      "description": "Sentinel Raven Reforged is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Raven Reforged is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/185.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -7037,7 +7037,7 @@
     {
       "tokenId": 186,
       "name": "Cipher Nyx Exile",
-      "description": "Cipher Nyx Exile is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Cipher Nyx Exile is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/186.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -7075,7 +7075,7 @@
     {
       "tokenId": 187,
       "name": "Echo Dusk Sovereign",
-      "description": "Echo Dusk Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Echo Dusk Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/187.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -7113,7 +7113,7 @@
     {
       "tokenId": 188,
       "name": "Titan Veil Unknown",
-      "description": "Titan Veil Unknown is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Titan Veil Unknown is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/188.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -7151,7 +7151,7 @@
     {
       "tokenId": 189,
       "name": "Arclight Phantom Lastlight",
-      "description": "Arclight Phantom Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Arclight Phantom Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/189.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -7189,7 +7189,7 @@
     {
       "tokenId": 190,
       "name": "Rogue Obsidian Protocol",
-      "description": "Rogue Obsidian Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rogue Obsidian Protocol is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/190.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -7227,7 +7227,7 @@
     {
       "tokenId": 191,
       "name": "Warden Morrow Mirage",
-      "description": "Warden Morrow Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Warden Morrow Mirage is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/191.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -7265,7 +7265,7 @@
     {
       "tokenId": 192,
       "name": "Rift Wraith Overdrive",
-      "description": "Rift Wraith Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rift Wraith Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/192.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -7303,7 +7303,7 @@
     {
       "tokenId": 193,
       "name": "Whisper Shade Origin",
-      "description": "Whisper Shade Origin is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Whisper Shade Origin is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/193.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -7341,7 +7341,7 @@
     {
       "tokenId": 194,
       "name": "Drifter Eclipse Apex",
-      "description": "Drifter Eclipse Apex is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Drifter Eclipse Apex is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/194.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -7379,7 +7379,7 @@
     {
       "tokenId": 195,
       "name": "Vanguard Noctis Prime",
-      "description": "Vanguard Noctis Prime is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Noctis Prime is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/195.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -7417,7 +7417,7 @@
     {
       "tokenId": 196,
       "name": "Striker Raven Zero",
-      "description": "Striker Raven Zero is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Striker Raven Zero is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/196.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -7455,7 +7455,7 @@
     {
       "tokenId": 197,
       "name": "Monarch Nyx Ascendant",
-      "description": "Monarch Nyx Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Monarch Nyx Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/197.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -7493,7 +7493,7 @@
     {
       "tokenId": 198,
       "name": "Outrider Dusk Unbound",
-      "description": "Outrider Dusk Unbound is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Outrider Dusk Unbound is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/198.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -7531,7 +7531,7 @@
     {
       "tokenId": 199,
       "name": "Revenant Veil Eternal",
-      "description": "Revenant Veil Eternal is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Revenant Veil Eternal is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/199.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -7569,7 +7569,7 @@
     {
       "tokenId": 200,
       "name": "Specter Phantom Awakened",
-      "description": "Specter Phantom Awakened is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Specter Phantom Awakened is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/200.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -7607,7 +7607,7 @@
     {
       "tokenId": 201,
       "name": "Oracle Obsidian Reforged",
-      "description": "Oracle Obsidian Reforged is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Oracle Obsidian Reforged is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/201.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -7645,7 +7645,7 @@
     {
       "tokenId": 202,
       "name": "Aegis Morrow Exile",
-      "description": "Aegis Morrow Exile is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Aegis Morrow Exile is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/202.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -7683,7 +7683,7 @@
     {
       "tokenId": 203,
       "name": "Paragon Wraith Sovereign",
-      "description": "Paragon Wraith Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Paragon Wraith Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/203.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -7721,7 +7721,7 @@
     {
       "tokenId": 204,
       "name": "Seeker Shade Unknown",
-      "description": "Seeker Shade Unknown is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Seeker Shade Unknown is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/204.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -7759,7 +7759,7 @@
     {
       "tokenId": 205,
       "name": "Nomad Eclipse Lastlight",
-      "description": "Nomad Eclipse Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Nomad Eclipse Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/205.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -7797,7 +7797,7 @@
     {
       "tokenId": 206,
       "name": "Sentinel Noctis Protocol",
-      "description": "Sentinel Noctis Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Noctis Protocol is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/206.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -7835,7 +7835,7 @@
     {
       "tokenId": 207,
       "name": "Cipher Raven Mirage",
-      "description": "Cipher Raven Mirage is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Cipher Raven Mirage is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/207.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -7873,7 +7873,7 @@
     {
       "tokenId": 208,
       "name": "Echo Nyx Overdrive",
-      "description": "Echo Nyx Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Echo Nyx Overdrive is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/208.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -7911,7 +7911,7 @@
     {
       "tokenId": 209,
       "name": "Titan Dusk Origin",
-      "description": "Titan Dusk Origin is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Titan Dusk Origin is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/209.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -7949,7 +7949,7 @@
     {
       "tokenId": 210,
       "name": "Arclight Veil Apex",
-      "description": "Arclight Veil Apex is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Arclight Veil Apex is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/210.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -7987,7 +7987,7 @@
     {
       "tokenId": 211,
       "name": "Rogue Phantom Prime",
-      "description": "Rogue Phantom Prime is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rogue Phantom Prime is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/211.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -8025,7 +8025,7 @@
     {
       "tokenId": 212,
       "name": "Warden Obsidian Zero",
-      "description": "Warden Obsidian Zero is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Warden Obsidian Zero is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/212.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -8063,7 +8063,7 @@
     {
       "tokenId": 213,
       "name": "Rift Morrow Ascendant",
-      "description": "Rift Morrow Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Rift Morrow Ascendant is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/213.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -8101,7 +8101,7 @@
     {
       "tokenId": 214,
       "name": "Whisper Wraith Unbound",
-      "description": "Whisper Wraith Unbound is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Whisper Wraith Unbound is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/214.svg",
       "faction": "UMBRA",
       "rarity": "Uncommon",
@@ -8139,7 +8139,7 @@
     {
       "tokenId": 215,
       "name": "Drifter Shade Eternal",
-      "description": "Drifter Shade Eternal is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Drifter Shade Eternal is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/215.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -8177,7 +8177,7 @@
     {
       "tokenId": 216,
       "name": "Vanguard Eclipse Awakened",
-      "description": "Vanguard Eclipse Awakened is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Eclipse Awakened is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/216.svg",
       "faction": "UMBRA",
       "rarity": "Rare",
@@ -8215,7 +8215,7 @@
     {
       "tokenId": 217,
       "name": "Striker Noctis Reforged",
-      "description": "Striker Noctis Reforged is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Striker Noctis Reforged is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/217.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -8253,7 +8253,7 @@
     {
       "tokenId": 218,
       "name": "Monarch Raven Exile",
-      "description": "Monarch Raven Exile is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Monarch Raven Exile is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/218.svg",
       "faction": "UMBRA",
       "rarity": "Epic",
@@ -8291,7 +8291,7 @@
     {
       "tokenId": 219,
       "name": "Outrider Nyx Sovereign",
-      "description": "Outrider Nyx Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Outrider Nyx Sovereign is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/219.svg",
       "faction": "UMBRA",
       "rarity": "Legendary",
@@ -8329,7 +8329,7 @@
     {
       "tokenId": 220,
       "name": "Revenant Dusk Unknown",
-      "description": "Revenant Dusk Unknown is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Revenant Dusk Unknown is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/220.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -8367,7 +8367,7 @@
     {
       "tokenId": 221,
       "name": "Specter Veil Lastlight",
-      "description": "Specter Veil Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Specter Veil Lastlight is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/221.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -8405,7 +8405,7 @@
     {
       "tokenId": 222,
       "name": "Oracle Phantom Protocol",
-      "description": "Oracle Phantom Protocol is a Genesis identity aligned with UMBRA, one of three origins in the NEXORA universe.",
+      "description": "Oracle Phantom Protocol is a Genesis identity aligned with UMBRA, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/222.svg",
       "faction": "UMBRA",
       "rarity": "Common",
@@ -8443,7 +8443,7 @@
     {
       "tokenId": 223,
       "name": "Aegis Quanta Mirage",
-      "description": "Aegis Quanta Mirage is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Aegis Quanta Mirage is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/223.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -8481,7 +8481,7 @@
     {
       "tokenId": 224,
       "name": "Paragon Orbit Overdrive",
-      "description": "Paragon Orbit Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Paragon Orbit Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/224.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -8519,7 +8519,7 @@
     {
       "tokenId": 225,
       "name": "Seeker Axiom Origin",
-      "description": "Seeker Axiom Origin is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Seeker Axiom Origin is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/225.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -8557,7 +8557,7 @@
     {
       "tokenId": 226,
       "name": "Nomad Ion Apex",
-      "description": "Nomad Ion Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Nomad Ion Apex is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/226.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -8595,7 +8595,7 @@
     {
       "tokenId": 227,
       "name": "Sentinel Pulse Prime",
-      "description": "Sentinel Pulse Prime is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Pulse Prime is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/227.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -8633,7 +8633,7 @@
     {
       "tokenId": 228,
       "name": "Cipher Flux Zero",
-      "description": "Cipher Flux Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Cipher Flux Zero is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/228.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -8671,7 +8671,7 @@
     {
       "tokenId": 229,
       "name": "Echo Vector Ascendant",
-      "description": "Echo Vector Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Echo Vector Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/229.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -8709,7 +8709,7 @@
     {
       "tokenId": 230,
       "name": "Titan Cipher Unbound",
-      "description": "Titan Cipher Unbound is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Titan Cipher Unbound is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/230.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -8747,7 +8747,7 @@
     {
       "tokenId": 231,
       "name": "Arclight Nexus Eternal",
-      "description": "Arclight Nexus Eternal is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Arclight Nexus Eternal is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/231.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -8785,7 +8785,7 @@
     {
       "tokenId": 232,
       "name": "Rogue Nova Awakened",
-      "description": "Rogue Nova Awakened is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rogue Nova Awakened is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/232.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -8823,7 +8823,7 @@
     {
       "tokenId": 233,
       "name": "Warden Glitch Reforged",
-      "description": "Warden Glitch Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Warden Glitch Reforged is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/233.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -8861,7 +8861,7 @@
     {
       "tokenId": 234,
       "name": "Rift Quanta Exile",
-      "description": "Rift Quanta Exile is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rift Quanta Exile is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/234.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -8899,7 +8899,7 @@
     {
       "tokenId": 235,
       "name": "Whisper Orbit Sovereign",
-      "description": "Whisper Orbit Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Whisper Orbit Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/235.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -8937,7 +8937,7 @@
     {
       "tokenId": 236,
       "name": "Drifter Axiom Unknown",
-      "description": "Drifter Axiom Unknown is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Drifter Axiom Unknown is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/236.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -8975,7 +8975,7 @@
     {
       "tokenId": 237,
       "name": "Vanguard Ion Lastlight",
-      "description": "Vanguard Ion Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Ion Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/237.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -9013,7 +9013,7 @@
     {
       "tokenId": 238,
       "name": "Striker Pulse Protocol",
-      "description": "Striker Pulse Protocol is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Striker Pulse Protocol is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/238.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -9051,7 +9051,7 @@
     {
       "tokenId": 239,
       "name": "Monarch Flux Mirage",
-      "description": "Monarch Flux Mirage is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Monarch Flux Mirage is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/239.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -9089,7 +9089,7 @@
     {
       "tokenId": 240,
       "name": "Outrider Vector Overdrive",
-      "description": "Outrider Vector Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Outrider Vector Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/240.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9127,7 +9127,7 @@
     {
       "tokenId": 241,
       "name": "Revenant Cipher Origin",
-      "description": "Revenant Cipher Origin is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Revenant Cipher Origin is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/241.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9165,7 +9165,7 @@
     {
       "tokenId": 242,
       "name": "Specter Nexus Apex",
-      "description": "Specter Nexus Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Specter Nexus Apex is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/242.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9203,7 +9203,7 @@
     {
       "tokenId": 243,
       "name": "Oracle Nova Prime",
-      "description": "Oracle Nova Prime is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Oracle Nova Prime is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/243.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -9241,7 +9241,7 @@
     {
       "tokenId": 244,
       "name": "Aegis Glitch Zero",
-      "description": "Aegis Glitch Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Aegis Glitch Zero is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/244.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -9279,7 +9279,7 @@
     {
       "tokenId": 245,
       "name": "Paragon Quanta Ascendant",
-      "description": "Paragon Quanta Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Paragon Quanta Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/245.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -9317,7 +9317,7 @@
     {
       "tokenId": 246,
       "name": "Seeker Orbit Unbound",
-      "description": "Seeker Orbit Unbound is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Seeker Orbit Unbound is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/246.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -9355,7 +9355,7 @@
     {
       "tokenId": 247,
       "name": "Nomad Axiom Eternal",
-      "description": "Nomad Axiom Eternal is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Nomad Axiom Eternal is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/247.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -9393,7 +9393,7 @@
     {
       "tokenId": 248,
       "name": "Sentinel Ion Awakened",
-      "description": "Sentinel Ion Awakened is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Ion Awakened is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/248.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -9431,7 +9431,7 @@
     {
       "tokenId": 249,
       "name": "Cipher Pulse Reforged",
-      "description": "Cipher Pulse Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Cipher Pulse Reforged is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/249.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -9469,7 +9469,7 @@
     {
       "tokenId": 250,
       "name": "Echo Flux Exile",
-      "description": "Echo Flux Exile is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Echo Flux Exile is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/250.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9507,7 +9507,7 @@
     {
       "tokenId": 251,
       "name": "Titan Vector Sovereign",
-      "description": "Titan Vector Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Titan Vector Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/251.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9545,7 +9545,7 @@
     {
       "tokenId": 252,
       "name": "Arclight Cipher Unknown",
-      "description": "Arclight Cipher Unknown is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Arclight Cipher Unknown is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/252.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9583,7 +9583,7 @@
     {
       "tokenId": 253,
       "name": "Rogue Nexus Lastlight",
-      "description": "Rogue Nexus Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rogue Nexus Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/253.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -9621,7 +9621,7 @@
     {
       "tokenId": 254,
       "name": "Warden Nova Protocol",
-      "description": "Warden Nova Protocol is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Warden Nova Protocol is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/254.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -9659,7 +9659,7 @@
     {
       "tokenId": 255,
       "name": "Rift Glitch Mirage",
-      "description": "Rift Glitch Mirage is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rift Glitch Mirage is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/255.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -9697,7 +9697,7 @@
     {
       "tokenId": 256,
       "name": "Whisper Quanta Overdrive",
-      "description": "Whisper Quanta Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Whisper Quanta Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/256.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -9735,7 +9735,7 @@
     {
       "tokenId": 257,
       "name": "Drifter Orbit Origin",
-      "description": "Drifter Orbit Origin is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Drifter Orbit Origin is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/257.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -9773,7 +9773,7 @@
     {
       "tokenId": 258,
       "name": "Vanguard Axiom Apex",
-      "description": "Vanguard Axiom Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Axiom Apex is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/258.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -9811,7 +9811,7 @@
     {
       "tokenId": 259,
       "name": "Striker Ion Prime",
-      "description": "Striker Ion Prime is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Striker Ion Prime is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/259.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -9849,7 +9849,7 @@
     {
       "tokenId": 260,
       "name": "Monarch Pulse Zero",
-      "description": "Monarch Pulse Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Monarch Pulse Zero is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/260.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9887,7 +9887,7 @@
     {
       "tokenId": 261,
       "name": "Outrider Flux Ascendant",
-      "description": "Outrider Flux Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Outrider Flux Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/261.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9925,7 +9925,7 @@
     {
       "tokenId": 262,
       "name": "Revenant Vector Unbound",
-      "description": "Revenant Vector Unbound is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Revenant Vector Unbound is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/262.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -9963,7 +9963,7 @@
     {
       "tokenId": 263,
       "name": "Specter Cipher Eternal",
-      "description": "Specter Cipher Eternal is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Specter Cipher Eternal is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/263.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -10001,7 +10001,7 @@
     {
       "tokenId": 264,
       "name": "Oracle Nexus Awakened",
-      "description": "Oracle Nexus Awakened is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Oracle Nexus Awakened is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/264.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -10039,7 +10039,7 @@
     {
       "tokenId": 265,
       "name": "Aegis Nova Reforged",
-      "description": "Aegis Nova Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Aegis Nova Reforged is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/265.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -10077,7 +10077,7 @@
     {
       "tokenId": 266,
       "name": "Paragon Glitch Exile",
-      "description": "Paragon Glitch Exile is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Paragon Glitch Exile is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/266.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -10115,7 +10115,7 @@
     {
       "tokenId": 267,
       "name": "Seeker Quanta Sovereign",
-      "description": "Seeker Quanta Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Seeker Quanta Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/267.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -10153,7 +10153,7 @@
     {
       "tokenId": 268,
       "name": "Nomad Orbit Unknown",
-      "description": "Nomad Orbit Unknown is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Nomad Orbit Unknown is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/268.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -10191,7 +10191,7 @@
     {
       "tokenId": 269,
       "name": "Sentinel Axiom Lastlight",
-      "description": "Sentinel Axiom Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Axiom Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/269.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -10229,7 +10229,7 @@
     {
       "tokenId": 270,
       "name": "Cipher Ion Protocol",
-      "description": "Cipher Ion Protocol is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Cipher Ion Protocol is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/270.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -10267,7 +10267,7 @@
     {
       "tokenId": 271,
       "name": "Echo Pulse Mirage",
-      "description": "Echo Pulse Mirage is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Echo Pulse Mirage is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/271.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -10305,7 +10305,7 @@
     {
       "tokenId": 272,
       "name": "Titan Flux Overdrive",
-      "description": "Titan Flux Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Titan Flux Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/272.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -10343,7 +10343,7 @@
     {
       "tokenId": 273,
       "name": "Arclight Vector Origin",
-      "description": "Arclight Vector Origin is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Arclight Vector Origin is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/273.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -10381,7 +10381,7 @@
     {
       "tokenId": 274,
       "name": "Rogue Cipher Apex",
-      "description": "Rogue Cipher Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rogue Cipher Apex is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/274.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -10419,7 +10419,7 @@
     {
       "tokenId": 275,
       "name": "Warden Nexus Prime",
-      "description": "Warden Nexus Prime is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Warden Nexus Prime is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/275.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -10457,7 +10457,7 @@
     {
       "tokenId": 276,
       "name": "Rift Nova Zero",
-      "description": "Rift Nova Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rift Nova Zero is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/276.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -10495,7 +10495,7 @@
     {
       "tokenId": 277,
       "name": "Whisper Glitch Ascendant",
-      "description": "Whisper Glitch Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Whisper Glitch Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/277.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -10533,7 +10533,7 @@
     {
       "tokenId": 278,
       "name": "Drifter Quanta Unbound",
-      "description": "Drifter Quanta Unbound is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Drifter Quanta Unbound is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/278.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -10571,7 +10571,7 @@
     {
       "tokenId": 279,
       "name": "Vanguard Orbit Eternal",
-      "description": "Vanguard Orbit Eternal is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Orbit Eternal is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/279.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -10609,7 +10609,7 @@
     {
       "tokenId": 280,
       "name": "Striker Axiom Awakened",
-      "description": "Striker Axiom Awakened is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Striker Axiom Awakened is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/280.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -10647,7 +10647,7 @@
     {
       "tokenId": 281,
       "name": "Monarch Ion Reforged",
-      "description": "Monarch Ion Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Monarch Ion Reforged is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/281.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -10685,7 +10685,7 @@
     {
       "tokenId": 282,
       "name": "Outrider Pulse Exile",
-      "description": "Outrider Pulse Exile is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Outrider Pulse Exile is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/282.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -10723,7 +10723,7 @@
     {
       "tokenId": 283,
       "name": "Revenant Flux Sovereign",
-      "description": "Revenant Flux Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Revenant Flux Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/283.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -10761,7 +10761,7 @@
     {
       "tokenId": 284,
       "name": "Specter Vector Unknown",
-      "description": "Specter Vector Unknown is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Specter Vector Unknown is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/284.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -10799,7 +10799,7 @@
     {
       "tokenId": 285,
       "name": "Oracle Cipher Lastlight",
-      "description": "Oracle Cipher Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Oracle Cipher Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/285.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -10837,7 +10837,7 @@
     {
       "tokenId": 286,
       "name": "Aegis Nexus Protocol",
-      "description": "Aegis Nexus Protocol is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Aegis Nexus Protocol is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/286.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -10875,7 +10875,7 @@
     {
       "tokenId": 287,
       "name": "Paragon Nova Mirage",
-      "description": "Paragon Nova Mirage is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Paragon Nova Mirage is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/287.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -10913,7 +10913,7 @@
     {
       "tokenId": 288,
       "name": "Seeker Glitch Overdrive",
-      "description": "Seeker Glitch Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Seeker Glitch Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/288.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -10951,7 +10951,7 @@
     {
       "tokenId": 289,
       "name": "Nomad Quanta Origin",
-      "description": "Nomad Quanta Origin is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Nomad Quanta Origin is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/289.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -10989,7 +10989,7 @@
     {
       "tokenId": 290,
       "name": "Sentinel Orbit Apex",
-      "description": "Sentinel Orbit Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Orbit Apex is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/290.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11027,7 +11027,7 @@
     {
       "tokenId": 291,
       "name": "Cipher Axiom Prime",
-      "description": "Cipher Axiom Prime is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Cipher Axiom Prime is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/291.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11065,7 +11065,7 @@
     {
       "tokenId": 292,
       "name": "Echo Ion Zero",
-      "description": "Echo Ion Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Echo Ion Zero is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/292.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11103,7 +11103,7 @@
     {
       "tokenId": 293,
       "name": "Titan Pulse Ascendant",
-      "description": "Titan Pulse Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Titan Pulse Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/293.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -11141,7 +11141,7 @@
     {
       "tokenId": 294,
       "name": "Arclight Flux Unbound",
-      "description": "Arclight Flux Unbound is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Arclight Flux Unbound is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/294.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -11179,7 +11179,7 @@
     {
       "tokenId": 295,
       "name": "Rogue Vector Eternal",
-      "description": "Rogue Vector Eternal is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rogue Vector Eternal is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/295.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -11217,7 +11217,7 @@
     {
       "tokenId": 296,
       "name": "Warden Cipher Awakened",
-      "description": "Warden Cipher Awakened is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Warden Cipher Awakened is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/296.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -11255,7 +11255,7 @@
     {
       "tokenId": 297,
       "name": "Rift Nexus Reforged",
-      "description": "Rift Nexus Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rift Nexus Reforged is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/297.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -11293,7 +11293,7 @@
     {
       "tokenId": 298,
       "name": "Whisper Nova Exile",
-      "description": "Whisper Nova Exile is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Whisper Nova Exile is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/298.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -11331,7 +11331,7 @@
     {
       "tokenId": 299,
       "name": "Drifter Glitch Sovereign",
-      "description": "Drifter Glitch Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Drifter Glitch Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/299.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -11369,7 +11369,7 @@
     {
       "tokenId": 300,
       "name": "Vanguard Quanta Unknown",
-      "description": "Vanguard Quanta Unknown is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Quanta Unknown is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/300.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11407,7 +11407,7 @@
     {
       "tokenId": 301,
       "name": "Striker Orbit Lastlight",
-      "description": "Striker Orbit Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Striker Orbit Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/301.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11445,7 +11445,7 @@
     {
       "tokenId": 302,
       "name": "Monarch Axiom Protocol",
-      "description": "Monarch Axiom Protocol is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Monarch Axiom Protocol is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/302.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11483,7 +11483,7 @@
     {
       "tokenId": 303,
       "name": "Outrider Ion Mirage",
-      "description": "Outrider Ion Mirage is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Outrider Ion Mirage is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/303.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -11521,7 +11521,7 @@
     {
       "tokenId": 304,
       "name": "Revenant Pulse Overdrive",
-      "description": "Revenant Pulse Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Revenant Pulse Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/304.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -11559,7 +11559,7 @@
     {
       "tokenId": 305,
       "name": "Specter Flux Origin",
-      "description": "Specter Flux Origin is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Specter Flux Origin is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/305.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -11597,7 +11597,7 @@
     {
       "tokenId": 306,
       "name": "Oracle Vector Apex",
-      "description": "Oracle Vector Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Oracle Vector Apex is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/306.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -11635,7 +11635,7 @@
     {
       "tokenId": 307,
       "name": "Aegis Cipher Prime",
-      "description": "Aegis Cipher Prime is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Aegis Cipher Prime is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/307.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -11673,7 +11673,7 @@
     {
       "tokenId": 308,
       "name": "Paragon Nexus Zero",
-      "description": "Paragon Nexus Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Paragon Nexus Zero is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/308.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -11711,7 +11711,7 @@
     {
       "tokenId": 309,
       "name": "Seeker Nova Ascendant",
-      "description": "Seeker Nova Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Seeker Nova Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/309.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -11749,7 +11749,7 @@
     {
       "tokenId": 310,
       "name": "Nomad Glitch Unbound",
-      "description": "Nomad Glitch Unbound is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Nomad Glitch Unbound is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/310.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11787,7 +11787,7 @@
     {
       "tokenId": 311,
       "name": "Sentinel Quanta Eternal",
-      "description": "Sentinel Quanta Eternal is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Quanta Eternal is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/311.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11825,7 +11825,7 @@
     {
       "tokenId": 312,
       "name": "Cipher Orbit Awakened",
-      "description": "Cipher Orbit Awakened is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Cipher Orbit Awakened is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/312.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -11863,7 +11863,7 @@
     {
       "tokenId": 313,
       "name": "Echo Axiom Reforged",
-      "description": "Echo Axiom Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Echo Axiom Reforged is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/313.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -11901,7 +11901,7 @@
     {
       "tokenId": 314,
       "name": "Titan Ion Exile",
-      "description": "Titan Ion Exile is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Titan Ion Exile is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/314.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -11939,7 +11939,7 @@
     {
       "tokenId": 315,
       "name": "Arclight Pulse Sovereign",
-      "description": "Arclight Pulse Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Arclight Pulse Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/315.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -11977,7 +11977,7 @@
     {
       "tokenId": 316,
       "name": "Rogue Flux Unknown",
-      "description": "Rogue Flux Unknown is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rogue Flux Unknown is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/316.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -12015,7 +12015,7 @@
     {
       "tokenId": 317,
       "name": "Warden Vector Lastlight",
-      "description": "Warden Vector Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Warden Vector Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/317.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -12053,7 +12053,7 @@
     {
       "tokenId": 318,
       "name": "Rift Cipher Protocol",
-      "description": "Rift Cipher Protocol is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Rift Cipher Protocol is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/318.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -12091,7 +12091,7 @@
     {
       "tokenId": 319,
       "name": "Whisper Nexus Mirage",
-      "description": "Whisper Nexus Mirage is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Whisper Nexus Mirage is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/319.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -12129,7 +12129,7 @@
     {
       "tokenId": 320,
       "name": "Drifter Nova Overdrive",
-      "description": "Drifter Nova Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Drifter Nova Overdrive is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/320.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -12167,7 +12167,7 @@
     {
       "tokenId": 321,
       "name": "Vanguard Glitch Origin",
-      "description": "Vanguard Glitch Origin is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Vanguard Glitch Origin is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/321.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -12205,7 +12205,7 @@
     {
       "tokenId": 322,
       "name": "Striker Quanta Apex",
-      "description": "Striker Quanta Apex is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Striker Quanta Apex is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/322.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -12243,7 +12243,7 @@
     {
       "tokenId": 323,
       "name": "Monarch Orbit Prime",
-      "description": "Monarch Orbit Prime is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Monarch Orbit Prime is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/323.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -12281,7 +12281,7 @@
     {
       "tokenId": 324,
       "name": "Outrider Axiom Zero",
-      "description": "Outrider Axiom Zero is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Outrider Axiom Zero is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/324.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
@@ -12319,7 +12319,7 @@
     {
       "tokenId": 325,
       "name": "Revenant Ion Ascendant",
-      "description": "Revenant Ion Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Revenant Ion Ascendant is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/325.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -12357,7 +12357,7 @@
     {
       "tokenId": 326,
       "name": "Specter Pulse Unbound",
-      "description": "Specter Pulse Unbound is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Specter Pulse Unbound is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/326.svg",
       "faction": "VORTEX",
       "rarity": "Rare",
@@ -12395,7 +12395,7 @@
     {
       "tokenId": 327,
       "name": "Oracle Flux Eternal",
-      "description": "Oracle Flux Eternal is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Oracle Flux Eternal is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/327.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -12433,7 +12433,7 @@
     {
       "tokenId": 328,
       "name": "Aegis Vector Awakened",
-      "description": "Aegis Vector Awakened is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Aegis Vector Awakened is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/328.svg",
       "faction": "VORTEX",
       "rarity": "Epic",
@@ -12471,7 +12471,7 @@
     {
       "tokenId": 329,
       "name": "Paragon Cipher Reforged",
-      "description": "Paragon Cipher Reforged is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Paragon Cipher Reforged is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/329.svg",
       "faction": "VORTEX",
       "rarity": "Legendary",
@@ -12509,7 +12509,7 @@
     {
       "tokenId": 330,
       "name": "Seeker Nexus Exile",
-      "description": "Seeker Nexus Exile is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Seeker Nexus Exile is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/330.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -12547,7 +12547,7 @@
     {
       "tokenId": 331,
       "name": "Nomad Nova Sovereign",
-      "description": "Nomad Nova Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Nomad Nova Sovereign is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/331.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -12585,7 +12585,7 @@
     {
       "tokenId": 332,
       "name": "Sentinel Glitch Unknown",
-      "description": "Sentinel Glitch Unknown is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Sentinel Glitch Unknown is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/332.svg",
       "faction": "VORTEX",
       "rarity": "Common",
@@ -12623,7 +12623,7 @@
     {
       "tokenId": 333,
       "name": "Cipher Quanta Lastlight",
-      "description": "Cipher Quanta Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the NEXORA universe.",
+      "description": "Cipher Quanta Lastlight is a Genesis identity aligned with VORTEX, one of three origins in the Nixoora universe.",
       "image": "https://rafibinarif1997.github.io/Nexxora/assets/nfts/333.svg",
       "faction": "VORTEX",
       "rarity": "Uncommon",
